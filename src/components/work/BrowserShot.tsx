@@ -24,7 +24,7 @@ export function BrowserShot({ slug, name, url, accent, sizes, priority, dark, cl
         <span className="h-2 w-2 rounded-full bg-[#e06c5a]" /><span className="h-2 w-2 rounded-full bg-[#e5b94e]" /><span className="h-2 w-2 rounded-full bg-[#62b36b]" />
         <span className={`ml-2 truncate rounded-full px-2.5 py-0.5 text-[9px] tracking-wide ${dark ? "bg-white/8 text-white/55" : "bg-white/80 text-[#625e56]"}`}>{host(url)}</span>
       </div>
-      <div className="relative aspect-[16/10]">
+      <div className="relative aspect-[16/10]" style={{ background: `radial-gradient(120% 90% at 20% 10%, ${accent}33, transparent 70%)` }}>
         {failed ? (
           <div className="absolute inset-0 flex items-end p-5" style={{ background: `radial-gradient(120% 90% at 20% 10%, ${accent}, #11110f 75%)` }}>
             <span className="font-editorial text-3xl leading-none text-white">{name}</span>
