@@ -20,7 +20,7 @@ for (const p of projects) {
     const ctx = await browser.newContext({ viewport: v.viewport, deviceScaleFactor: v.scale, isMobile: v.mobile, hasTouch: v.mobile, locale: "pt-BR", userAgent: v.mobile ? "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1" : undefined })
     const page = await ctx.newPage()
     try {
-      await page.goto(p.url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => page.waitForLoadState("load"))
+      await page.goto(p.shotUrl || p.url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => page.waitForLoadState("load"))
       await page.addStyleTag({ content: hide }).catch(() => {})
       await page.evaluate(() => window.scrollTo(0, 0))
       await page.waitForTimeout(4500)

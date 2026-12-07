@@ -166,7 +166,7 @@
       }
     },
     {
-      "slug": "caa-neuro", "name": "CAA Neuro", "url": "https://www.caaneuro.online", "sector": "saude-tea", "featured": true, "accent": "#3BB273",
+      "slug": "caa-neuro", "name": "CAA Neuro", "url": "https://www.caaneuro.online", "shotUrl": "https://www.caaneuro.online/autismo-caa", "sector": "saude-tea", "featured": true, "accent": "#3BB273",
       "stack": ["Next.js", "IA", "Voz", "App offline"],
       "pt": {
         "kind": "App gratuito de comunicação alternativa para autismo",
