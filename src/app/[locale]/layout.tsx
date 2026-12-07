@@ -9,14 +9,14 @@ type Props = { children: React.ReactNode; params: Promise<{ locale: string }> }
 
 const metaByLocale = {
   "pt-BR": {
-    title: "André Almeida | Websites, E-commerce, Automação e Autoridade Online",
-    description: "Criação de websites, e-commerce, Shopify, CRM, e-mail marketing, automação, SEO/GEO e autoridade online para empresas, profissionais e autores em todo o Brasil.",
+    title: "André Almeida | Sites, Lojas Virtuais e IA no WhatsApp que Vendem por Você",
+    description: "Eu construo a máquina que vende por você: site que aparece no Google, loja virtual com Pix e cartão, atendimento com IA no WhatsApp e Instagram e painel de vendas. 24 projetos no ar.",
     keywords: ["criação de sites", "site para empresas", "website profissional", "e-commerce próprio", "loja virtual", "Shopify Expert Brasil", "CRM", "email marketing", "automação", "SEO", "GEO", "autoridade online", "vender livros online"],
     ogLocale: "pt_BR",
   },
   en: {
-    title: "Andre Almeida | Websites, Ecommerce, Automation & Online Authority",
-    description: "Websites, ecommerce, Shopify, CRM, email marketing, automation, SEO/GEO and digital authority for businesses, professionals and authors in Brazil and worldwide.",
+    title: "Andre Almeida | Websites, Online Stores and WhatsApp AI That Sell for You",
+    description: "I build the machine that sells for you: a website that ranks on Google, an online store with card and Pix, AI customer service on WhatsApp and Instagram, and a sales dashboard. 24 live projects.",
     keywords: ["website development Brazil", "ecommerce developer", "Shopify expert", "owned ecommerce", "CRM integration", "email marketing", "automation", "SEO", "GEO", "online authority", "sell books online"],
     ogLocale: "en_US",
   },
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const lang = locale === "en" ? "en" : "pt-BR"
   const meta = metaByLocale[lang]
   return {
-    title: meta.title,
+    title: { absolute: meta.title },
     description: meta.description,
     keywords: [...meta.keywords],
     authors: [{ name: "Andre Almeida", url: `https://andre-almeida.online/${lang}/about` }],
