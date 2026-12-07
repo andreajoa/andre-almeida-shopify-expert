@@ -43,3 +43,10 @@
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Portfólio: faixa cinética de capacidades e brilho dos quadros 3D */
+@keyframes work-marquee { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
+.work-marquee { animation: work-marquee 48s linear infinite; }
+.work-marquee-rev { animation: work-marquee 56s linear infinite reverse; }
+.work-3d { transform-style: preserve-3d; }
+.work-glare { background: radial-gradient(600px circle at var(--gx,50%) var(--gy,0%), rgba(255,255,255,.22), transparent 45%); }

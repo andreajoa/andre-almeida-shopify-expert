@@ -8,24 +8,11 @@ import { AnimatedSection } from "@/components/shared/AnimatedSection"
 import { CommercialInfrastructureSection } from "@/components/home/CommercialInfrastructureSection"
 import { Analytics } from "@/lib/analytics"
 import { SITE_CONFIG } from "@/lib/constants"
+import { copyOf, featuredProjects, sectors, shot } from "@/lib/work"
 
 type LocaleKey = "pt-BR" | "en"
 type Project = { title: string; category: string; description: string; image: string; href: string; index: string; featured?: boolean }
 
-const projects: Record<LocaleKey, Project[]> = {
-  "pt-BR": [
-    { title: "NOVA AI Studio", category: "IA · SAAS · PRODUTO", description: "Uma plataforma de criação com IA transformada em produto digital com identidade, clareza e experiência de uso.", image: "/portfolio-real/nova-card.webp", href: "https://www.novvideos.online/", index: "01", featured: true },
-    { title: "CAA Neuro", category: "APP · ACESSIBILIDADE · IA", description: "Tecnologia assistiva com comunicação alternativa, voz, tradução e recursos terapêuticos em uma experiência acessível.", image: "/portfolio-real/caa-neuro-card.webp", href: "https://www.caaneuro.online/", index: "02" },
-    { title: "AMB Boutique", category: "E-COMMERCE · MODA", description: "E-commerce de moda feminina com direção editorial, experiência internacional, merchandising e jornada de compra pensada para conversão.", image: "/brand/amb-boutique-live.png", href: "https://www.ambboutique.online/", index: "03" },
-    { title: "Brinqueteando", category: "E-COMMERCE · EDUCAÇÃO", description: "Loja de brinquedos terapêuticos com jornada digital pensada para confiança, clareza e conversão.", image: "/portfolio-real/brinqueteando-card.webp", href: "https://www.brinqueteando.online/", index: "04" },
-  ],
-  en: [
-    { title: "NOVA AI Studio", category: "AI · SAAS · PRODUCT", description: "An AI creation platform shaped into a digital product with clear identity, positioning and user experience.", image: "/portfolio-real/nova-card.webp", href: "https://www.novvideos.online/", index: "01", featured: true },
-    { title: "CAA Neuro", category: "APP · ACCESSIBILITY · AI", description: "Assistive technology combining alternative communication, voice, translation and therapeutic resources.", image: "/portfolio-real/caa-neuro-card.webp", href: "https://www.caaneuro.online/", index: "02" },
-    { title: "AMB Boutique", category: "ECOMMERCE · FASHION", description: "A women’s fashion ecommerce experience combining editorial direction, international merchandising and a conversion-focused customer journey.", image: "/brand/amb-boutique-live.png", href: "https://www.ambboutique.online/", index: "03" },
-    { title: "Brinqueteando", category: "ECOMMERCE · EDUCATION", description: "A therapeutic toy store with a digital journey built around trust, clarity and conversion.", image: "/portfolio-real/brinqueteando-card.webp", href: "https://www.brinqueteando.online/", index: "04" },
-  ],
-}
 
 const copy = {
   "pt-BR": {
@@ -122,7 +109,7 @@ export function PremiumHome() {
   const locale = useLocale() as LocaleKey
   const lang: LocaleKey = locale === "en" ? "en" : "pt-BR"
   const c = copy[lang]
-  const selectedProjects = projects[lang]
+  const selectedProjects: Project[] = featuredProjects.slice(0, 4).map((p, i) => ({ title: p.name, category: `${sectors[p.sector][lang === "en" ? "en" : "pt"]} · ${copyOf(p, lang).kind}`.toUpperCase(), description: copyOf(p, lang).summary, image: shot(p.slug), href: `/${lang}/portfolio/${p.slug}`, index: String(i + 1).padStart(2, "0"), featured: i === 0 }))
   const whatsappText = encodeURIComponent(lang === "pt-BR" ? "Olá André, vi seu site e quero conversar sobre um projeto digital." : "Hi Andre, I saw your website and want to talk about a digital project.")
   const whatsappUrl = `https://wa.me/${SITE_CONFIG.whatsapp}?text=${whatsappText}`
 
@@ -157,7 +144,7 @@ export function PremiumHome() {
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-10 xl:px-14">
           <div className="grid gap-8 lg:grid-cols-[0.35fr_0.65fr] lg:gap-16"><p className="text-[10px] font-semibold tracking-[0.2em] text-[#77736b]">{c.projectsEyebrow}</p><div><h2 className="max-w-5xl font-editorial text-[clamp(2.8rem,6vw,6rem)] leading-[0.94] tracking-[-0.045em]">{c.projectsTitle}</h2><p className="mt-7 max-w-2xl text-base leading-7 text-[#666259] sm:text-lg sm:leading-8">{c.projectsIntro}</p></div></div>
           <div className="mt-16 grid gap-5 lg:mt-24 lg:grid-cols-12">
-            {selectedProjects.map((project, index) => <AnimatedSection key={project.title} delay={index * 0.04} className={project.featured ? "lg:col-span-7" : index === 1 ? "lg:col-span-5" : "lg:col-span-6"}><a href={project.href} target="_blank" rel="noopener noreferrer" onClick={() => Analytics.ctaClick(`premium_project_${project.title}`)} className="group block h-full border-t border-[#cfc8bc] pt-4"><div className={`relative overflow-hidden bg-[#d8d1c5] ${project.featured ? "aspect-[1.16/1]" : "aspect-[1.1/1]"}`}><div className="absolute inset-x-4 top-1/2 aspect-[45/31] -translate-y-1/2 overflow-hidden bg-white shadow-[0_24px_60px_rgba(42,38,31,0.18)] sm:inset-x-7"><Image src={project.image} alt={`Projeto ${project.title}`} fill quality={80} className="object-contain transition duration-700 ease-out group-hover:scale-[1.012]" sizes={project.featured ? "(max-width: 1024px) 92vw, 54vw" : "(max-width: 1024px) 92vw, 38vw"}/></div></div><div className="grid grid-cols-[1fr_auto] gap-5 py-5 sm:py-6"><div><p className="text-[9px] font-semibold tracking-[0.16em] text-[#807b71]">{project.category}</p><h3 className="mt-3 font-editorial text-3xl leading-none tracking-[-0.03em] sm:text-4xl">{project.title}</h3><p className="mt-3 max-w-xl text-sm leading-6 text-[#6c675e]">{project.description}</p></div><div className="text-right"><span className="text-[10px] font-semibold tracking-[0.15em] text-[#807b71]">{project.index}</span><span className="mt-8 hidden items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.14em] sm:flex">{c.viewProject}<ArrowUpRight className="h-3.5 w-3.5" /></span></div></div></a></AnimatedSection>)}
+            {selectedProjects.map((project, index) => <AnimatedSection key={project.title} delay={index * 0.04} className={project.featured ? "lg:col-span-7" : index === 1 ? "lg:col-span-5" : "lg:col-span-6"}><Link href={project.href} onClick={() => Analytics.ctaClick(`premium_project_${project.title}`)} className="group block h-full border-t border-[#cfc8bc] pt-4"><div className={`relative overflow-hidden bg-[#d8d1c5] ${project.featured ? "aspect-[1.16/1]" : "aspect-[1.1/1]"}`}><div className="absolute inset-x-4 top-1/2 aspect-[45/31] -translate-y-1/2 overflow-hidden bg-white shadow-[0_24px_60px_rgba(42,38,31,0.18)] sm:inset-x-7"><Image src={project.image} alt={`Projeto ${project.title}`} fill quality={75} className="object-cover object-top transition duration-700 ease-out group-hover:scale-[1.012]" sizes={project.featured ? "(max-width: 1024px) 92vw, 54vw" : "(max-width: 1024px) 92vw, 38vw"}/></div></div><div className="grid grid-cols-[1fr_auto] gap-5 py-5 sm:py-6"><div><p className="text-[9px] font-semibold tracking-[0.16em] text-[#807b71]">{project.category}</p><h3 className="mt-3 font-editorial text-3xl leading-none tracking-[-0.03em] sm:text-4xl">{project.title}</h3><p className="mt-3 max-w-xl text-sm leading-6 text-[#6c675e]">{project.description}</p></div><div className="text-right"><span className="text-[10px] font-semibold tracking-[0.15em] text-[#807b71]">{project.index}</span><span className="mt-8 hidden items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.14em] sm:flex">{c.viewProject}<ArrowUpRight className="h-3.5 w-3.5" /></span></div></div></Link></AnimatedSection>)}
           </div>
           <div className="mt-12 flex justify-end"><Link href={`/${lang}/portfolio`} onClick={() => Analytics.ctaClick("premium_all_projects")} className="group inline-flex items-center gap-3 border-b border-[#11110f] pb-2 text-[10px] font-semibold uppercase tracking-[0.14em]">{c.allProjects}<ArrowUpRight className="h-4 w-4" /></Link></div>
         </div>
