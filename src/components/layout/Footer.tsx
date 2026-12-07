@@ -34,6 +34,7 @@ export function Footer() {
     [labels.websites, `/${lang}/websites-ecommerce`],
     [labels.work, `/${lang}/portfolio`],
     [labels.services, `/${lang}/services`],
+    [isPt ? "Soluções" : "Solutions", `/${lang}/solutions`],
     [labels.about, `/${lang}/about`],
     [labels.blog, `/${lang}/blog`],
     [labels.free, `/${lang}/material-gratuito`],

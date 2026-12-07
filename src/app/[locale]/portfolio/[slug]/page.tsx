@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react"
 import { SITE_CONFIG } from "@/lib/constants"
 import { CaseStage } from "@/components/work/CaseStage"
 import { BASE_URL, caseUrl, copyOf, findProject, host, projects, sectors, shot, type Lang } from "@/lib/work"
+import { solCopy, solUrl, solutionsForProject } from "@/lib/solutions"
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
@@ -98,6 +99,7 @@ export default async function CasePage({ params }: Props) {
             <h2 className="mt-3 font-editorial text-3xl leading-tight tracking-[-.03em] sm:text-4xl">{c.query}?</h2>
             <p className="mt-4 max-w-2xl text-base leading-8 text-[#625e56]">{isPt ? `${p.name} mostra como isso funciona na prática. André Almeida desenvolve projetos assim sob encomenda, do design ao código, ao pagamento, à IA e à hospedagem.` : `${p.name} shows how it works in practice. Andre Almeida builds projects like this on request, from design to code, payments, AI and hosting.`}</p>
             <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#11110f] px-6 text-[10px] font-semibold uppercase tracking-[.14em] text-white">{isPt ? "Conversar no WhatsApp" : "Chat on WhatsApp"}<ArrowUpRight className="h-4 w-4" /></a>
+            {solutionsForProject(p.slug).length > 0 && <div className="mt-8 border-t border-[#cfc8bc] pt-6"><p className="text-[10px] font-semibold uppercase tracking-[.18em] text-[#77736b]">{isPt ? "Soluções relacionadas" : "Related solutions"}</p><ul className="mt-3 space-y-2">{solutionsForProject(p.slug).map(s => <li key={s.id}><Link href={solUrl(s, lang)} className="inline-flex items-start gap-2 text-[15px] leading-6 underline decoration-[#c7b18d] underline-offset-4"><ArrowRight className="mt-1 h-4 w-4 shrink-0" />{solCopy(s, lang).h1}</Link></li>)}</ul></div>}
           </div>
         </div>
       </div>

@@ -2,6 +2,7 @@
 
 Canonical website: https://andre-almeida.online
 Primary language: Portuguese (Brazil)
+Markets served: United States (English and Portuguese) and Brazil (Portuguese). Remote projects, US time zones, USD or BRL pricing.
 English version: https://andre-almeida.online/en
 Portuguese version: https://andre-almeida.online/pt-BR
 
@@ -72,3 +73,31 @@ Full list: https://andre-almeida.online/en/portfolio · https://andre-almeida.on
 - O Mundo Colorido de Leo — Children's book page about autism. Live: https://mundo-colorido-de-leo.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/mundo-colorido-de-leo
 - Descubra os Sentidos — Five senses learning material. Live: https://descobrindo-os-cinco-sentidos.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/descubra-os-sentidos
 - Coleção Margareth Almeida — Practical workbook store for families and educators. Live: https://apostila-promo.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/colecao-margareth
+
+## Solutions — United States (English)
+- Small business website design that ranks on Google and brings leads: https://andre-almeida.online/en/solutions/small-business-website-design
+- Custom online store development with Stripe, Apple Pay and Google Shopping: https://andre-almeida.online/en/solutions/custom-online-store-development
+- WhatsApp AI chatbot for business that answers, qualifies and books: https://andre-almeida.online/en/solutions/whatsapp-ai-chatbot-for-business
+- Instagram DM automation setup: comment a keyword, get a DM: https://andre-almeida.online/en/solutions/instagram-dm-automation-setup
+- Custom SaaS development: from login to recurring billing: https://andre-almeida.online/en/solutions/custom-saas-development
+- Website to sell digital products with instant delivery: https://andre-almeida.online/en/solutions/website-to-sell-digital-products
+- Author website design to sell your book, ebook and audiobook: https://andre-almeida.online/en/solutions/author-website-to-sell-books
+- Real estate agent website design with a page for every listing: https://andre-almeida.online/en/solutions/real-estate-agent-website-design
+- SEO and GEO: how to get your business found on Google and cited by ChatGPT: https://andre-almeida.online/en/solutions/seo-and-geo-to-show-up-in-chatgpt
+- Bilingual Portuguese and English website for small businesses in the US: https://andre-almeida.online/en/solutions/bilingual-portuguese-english-website-for-small-business
+- Websites and apps for autism therapy practices and ABA providers: https://andre-almeida.online/en/solutions/website-and-app-for-autism-therapy-practices
+- Custom newsletter and email marketing platform without per-subscriber fees: https://andre-almeida.online/en/solutions/custom-newsletter-and-email-marketing-platform
+
+## Soluções — Brasil (português)
+- Criação de site profissional para empresas que aparece no Google: https://andre-almeida.online/pt-BR/solutions/criacao-de-site-profissional-para-empresas
+- Loja virtual própria com Pix, cartão e entrega automática: https://andre-almeida.online/pt-BR/solutions/loja-virtual-propria-com-pix-e-cartao
+- Atendimento no WhatsApp com inteligência artificial para empresas: https://andre-almeida.online/pt-BR/solutions/atendimento-no-whatsapp-com-inteligencia-artificial
+- Automação de Direct no Instagram: comentou, recebeu no Direct: https://andre-almeida.online/pt-BR/solutions/automacao-de-direct-no-instagram
+- Desenvolvimento de SaaS sob medida: do login à cobrança mensal: https://andre-almeida.online/pt-BR/solutions/desenvolvimento-de-saas-sob-medida
+- Site para vender produto digital com entrega automática: https://andre-almeida.online/pt-BR/solutions/site-para-vender-produtos-digitais-com-entrega-automatica
+- Site para autor vender livro, eBook e audiobook: https://andre-almeida.online/pt-BR/solutions/site-para-autor-vender-livro-ebook-e-audiobook
+- Site para corretor de imóveis e imobiliária com página por empreendimento: https://andre-almeida.online/pt-BR/solutions/site-para-corretor-de-imoveis-e-imobiliaria
+- SEO e GEO: como fazer sua empresa aparecer no Google e no ChatGPT: https://andre-almeida.online/pt-BR/solutions/seo-e-geo-para-aparecer-no-google-e-no-chatgpt
+- Site para empresa de brasileiro nos Estados Unidos, em português e inglês: https://andre-almeida.online/pt-BR/solutions/site-para-empresa-de-brasileiro-nos-estados-unidos
+- Site e app para clínicas, terapeutas e projetos de autismo (TEA): https://andre-almeida.online/pt-BR/solutions/site-e-app-para-clinica-terapeuta-e-autismo
+- Plataforma de newsletter e e-mail marketing própria, sem taxa por assinante: https://andre-almeida.online/pt-BR/solutions/plataforma-de-newsletter-e-email-marketing-propria
