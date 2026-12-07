@@ -1,0 +1,364 @@
+{
+  "solutions": [
+    {
+      "id": "business-website",
+      "proof": ["thony-oliveira-imoveis", "tudo-sume", "verotask"],
+      "pt": {
+        "slug": "criacao-de-site-profissional-para-empresas",
+        "h1": "Criação de site profissional para empresas que aparece no Google",
+        "meta": "Site profissional para empresa e prestador de serviço: rápido, aparece no Google e nas respostas das IAs, com WhatsApp e orçamento online. Feito por André Almeida.",
+        "answer": "Um site profissional para empresas precisa carregar rápido no celular, explicar em poucos segundos o que a empresa faz, aparecer no Google para as buscas da cidade e levar o visitante ao WhatsApp ou a um orçamento. André Almeida desenvolve sites assim do zero, com SEO local, páginas por serviço e cidade e medição de cada contato.",
+        "for": ["Prestadores de serviço e profissionais liberais", "Comércio local que quer ser achado na cidade", "Empresas que hoje dependem só do Instagram"],
+        "includes": ["Design sob medida, sem template", "Páginas por serviço e por cidade para busca local", "Botão de WhatsApp e formulário de orçamento", "Dados estruturados para Google e IAs (GEO)", "Hospedagem com HTTPS e domínio próprio", "Painel de visitas e contatos"],
+        "faq": [
+          { "q": "Quanto tempo leva para criar um site profissional?", "a": "Um site institucional costuma ficar pronto em 2 a 4 semanas, conforme o número de páginas e de serviços." },
+          { "q": "O site vai aparecer no Google?", "a": "Sim. Cada página é escrita para uma busca real, com título, descrição, dados estruturados e sitemap enviados ao Google e ao Bing." },
+          { "q": "Preciso ter domínio e hospedagem?", "a": "Não. André Almeida cuida do domínio, da hospedagem e do certificado de segurança." }
+        ]
+      },
+      "en": {
+        "slug": "small-business-website-design",
+        "h1": "Small business website design that ranks on Google and brings leads",
+        "meta": "Custom small business website for US companies: fast, mobile-first, built to rank on Google and show up in AI answers, with click-to-call, quote forms and lead tracking.",
+        "answer": "A small business website should load fast on a phone, explain what you do in seconds, rank for local searches and turn visitors into calls, texts or quote requests. Andre Almeida builds custom websites for US small businesses with local SEO, one page per service and city, and lead tracking, without templates.",
+        "for": ["Contractors, clinics and service businesses", "Local shops that want to be found in their city", "Businesses that rely only on social media today"],
+        "includes": ["Custom design, no templates", "Service and city pages for local SEO", "Click-to-call, text and quote forms", "Structured data for Google and AI search", "Hosting, SSL and custom domain", "Lead and traffic dashboard"],
+        "faq": [
+          { "q": "How long does a small business website take?", "a": "Most business websites launch in 2 to 4 weeks, depending on the number of pages and services." },
+          { "q": "Will my website rank on Google?", "a": "Every page targets a real search with titles, descriptions, structured data and a sitemap submitted to Google and Bing." },
+          { "q": "Do you work with businesses in the United States?", "a": "Yes. Projects are run remotely in English, on US time zones, with US pricing and payments." }
+        ]
+      }
+    },
+    {
+      "id": "online-store",
+      "proof": ["amb-boutique", "brinqueteando", "trilha-aprova"],
+      "pt": {
+        "slug": "loja-virtual-propria-com-pix-e-cartao",
+        "h1": "Loja virtual própria com Pix, cartão e entrega automática",
+        "meta": "Loja virtual própria sem mensalidade de plataforma: Pix e cartão, frete, carrinho abandonado, Google Shopping e painel de pedidos. Desenvolvida por André Almeida.",
+        "answer": "Uma loja virtual própria vende sem depender só de marketplace: o cliente paga com Pix ou cartão, recebe e-mails do pedido e volta pelo carrinho abandonado, e os produtos aparecem no Google Shopping. André Almeida desenvolve lojas assim do zero, como a AMB Boutique e a BrinqueTEAndo, com painel de pedidos e checkout próprio.",
+        "for": ["Marcas que vendem só pelo Instagram ou marketplace", "Lojas que querem margem maior", "Quem vende para o Brasil e para fora"],
+        "includes": ["Vitrine sob medida com fotos e variações", "Checkout com Pix, cartão e parcelamento", "Cálculo de frete e e-mails do pedido", "Recuperação de carrinho abandonado", "Produtos no Google Shopping", "Painel de pedidos e clientes"],
+        "faq": [
+          { "q": "Vale mais a pena loja própria ou marketplace?", "a": "O marketplace traz tráfego, mas cobra comissão e não deixa você ficar com o cliente. A loja própria guarda os dados do cliente e a margem, e os dois podem funcionar juntos." },
+          { "q": "A loja aceita Pix?", "a": "Sim. Pix e cartão com confirmação automática, e o pedido já entra no painel." },
+          { "q": "Dá para vender para fora do Brasil?", "a": "Sim. A AMB Boutique vende para Estados Unidos, Canadá, Reino Unido, Austrália e Nova Zelândia com preço em moeda local." }
+        ]
+      },
+      "en": {
+        "slug": "custom-online-store-development",
+        "h1": "Custom online store development with Stripe, Apple Pay and Google Shopping",
+        "meta": "Custom ecommerce store for US brands: Stripe, Apple Pay and Google Pay checkout, abandoned cart emails, Google Shopping feed and an order dashboard. Built by Andre Almeida.",
+        "answer": "A custom online store lets a brand keep its margin and its customer data: shoppers pay with card, Apple Pay or Google Pay, get order emails and come back through abandoned cart reminders, and products are listed on Google Shopping. Andre Almeida builds custom stores like AMB Boutique, which sells in the US in local currency.",
+        "for": ["Brands selling only on Instagram, Etsy or Amazon", "Stores that outgrew a template", "Brands selling across the US, Canada and the UK"],
+        "includes": ["Custom storefront with variants and size guides", "Stripe checkout with Apple Pay and Google Pay", "Shipping rules and order emails", "Abandoned cart recovery", "Google Merchant Center product feed", "Orders and customer dashboard"],
+        "faq": [
+          { "q": "Custom store or Shopify?", "a": "Shopify is quick to start; a custom store removes monthly app costs and gives full control of design and checkout. Andre builds both and recommends based on your catalog and budget." },
+          { "q": "Can products show up on Google Shopping?", "a": "Yes. The store generates a Merchant Center feed with price, size, gender and shipping so products can be approved for free listings and ads." },
+          { "q": "Do you build stores for US brands?", "a": "Yes. AMB Boutique ships to the US, Canada, UK, Australia and New Zealand with local-currency pricing." }
+        ]
+      }
+    },
+    {
+      "id": "whatsapp-ai",
+      "proof": ["atenza", "flownexa"],
+      "pt": {
+        "slug": "atendimento-no-whatsapp-com-inteligencia-artificial",
+        "h1": "Atendimento no WhatsApp com inteligência artificial para empresas",
+        "meta": "IA que responde clientes no WhatsApp 24 horas, tira dúvidas, qualifica e passa para um humano quando precisa, ligada ao CRM. Desenvolvida por André Almeida.",
+        "answer": "Atendimento no WhatsApp com IA é um assistente treinado com as informações da empresa que responde clientes 24 horas, tira dúvidas sobre preço e prazo, qualifica o interesse e transfere para um atendente quando precisa. André Almeida desenvolveu a Atenza, plataforma de atendimento no WhatsApp com IA e CRM, e monta soluções assim sob medida.",
+        "for": ["Empresas que perdem venda por demora no WhatsApp", "Clínicas, lojas e imobiliárias com muito volume de mensagens", "Equipes com vários atendentes no mesmo número"],
+        "includes": ["IA treinada com o conteúdo da empresa", "Vários atendentes no mesmo número", "Transferência da IA para humano", "CRM com funil e etiquetas", "Follow-up automático", "Relatórios de atendimento"],
+        "faq": [
+          { "q": "A IA no WhatsApp pode errar informação?", "a": "Ela responde com base no conteúdo cadastrado da empresa e transfere para um humano quando a pergunta foge desse conteúdo." },
+          { "q": "Funciona com o número que eu já uso?", "a": "Sim, o número da empresa é conectado à plataforma e os atendentes continuam usando o mesmo número." },
+          { "q": "Qual a diferença para um chatbot de menu?", "a": "O chatbot de menu só segue botões. A IA entende a pergunta escrita ou em áudio e responde em linguagem natural." }
+        ]
+      },
+      "en": {
+        "slug": "whatsapp-ai-chatbot-for-business",
+        "h1": "WhatsApp AI chatbot for business that answers, qualifies and books",
+        "meta": "AI assistant for WhatsApp Business that replies 24/7, answers pricing and availability questions, qualifies leads and hands off to a human. Built by Andre Almeida.",
+        "answer": "A WhatsApp AI chatbot for business is an assistant trained on your company's information that replies to customers 24/7, answers questions about pricing and availability, qualifies leads and hands off to a person when needed. Andre Almeida built Atenza, a WhatsApp AI customer service platform with a CRM, and builds custom setups for businesses.",
+        "for": ["Businesses serving Spanish- and Portuguese-speaking customers on WhatsApp", "Clinics, stores and real estate teams with high message volume", "Teams sharing one WhatsApp number"],
+        "includes": ["AI trained on your business content", "Multiple agents on one number", "AI-to-human handoff", "CRM pipeline and tags", "Automatic follow-ups", "Conversation reports"],
+        "faq": [
+          { "q": "Is WhatsApp used by US businesses?", "a": "Yes, especially by businesses serving Latino and Brazilian communities and international customers, where WhatsApp is the default messaging app." },
+          { "q": "Can the AI answer in English, Spanish and Portuguese?", "a": "Yes. The assistant replies in the customer's language using the same business knowledge." },
+          { "q": "Does it work with my current number?", "a": "Yes. Your business number is connected and your team keeps using it." }
+        ]
+      }
+    },
+    {
+      "id": "instagram-automation",
+      "proof": ["flownexa", "atenza"],
+      "pt": {
+        "slug": "automacao-de-direct-no-instagram",
+        "h1": "Automação de Direct no Instagram: comentou, recebeu no Direct",
+        "meta": "Automação de Instagram pela API oficial da Meta: resposta automática a comentários e stories, IA no Direct e captura de leads. Desenvolvida por André Almeida.",
+        "answer": "Automação de Direct no Instagram envia uma mensagem automática quando alguém comenta uma palavra no post, responde stories e conversa com IA, sempre pela API oficial da Meta, sem risco de bloqueio. André Almeida desenvolveu a FlowNexa, ferramenta de automação de Instagram em reais, e configura fluxos de captação para marcas.",
+        "for": ["Criadores e marcas que vendem pelo Instagram", "Lançamentos com palavra-chave nos comentários", "Negócios que recebem muitas perguntas no Direct"],
+        "includes": ["Gatilho por comentário, story e palavra-chave", "Respostas com IA e transcrição de áudio", "Captura de e-mail e WhatsApp no Direct", "Fluxos de lançamento e cupom", "Integração com CRM", "Conexão pela API oficial da Meta"],
+        "faq": [
+          { "q": "Automação de Instagram dá bloqueio?", "a": "Não quando usa a API oficial da Meta, como a FlowNexa. Bloqueios vêm de ferramentas não oficiais." },
+          { "q": "Funciona em conta pessoal?", "a": "A API oficial exige conta profissional (criador ou empresa) ligada a uma página do Facebook." },
+          { "q": "A IA responde áudio no Direct?", "a": "Sim, os áudios são transcritos e a IA responde em texto." }
+        ]
+      },
+      "en": {
+        "slug": "instagram-dm-automation-setup",
+        "h1": "Instagram DM automation setup: comment a keyword, get a DM",
+        "meta": "Instagram DM automation through Meta's official API: auto-reply to comments and stories, AI replies in DMs and lead capture. Built by Andre Almeida.",
+        "answer": "Instagram DM automation sends a message when someone comments a keyword, replies to story mentions and chats with AI, all through Meta's official API so the account stays safe. Andre Almeida built FlowNexa, an Instagram automation tool, and sets up lead-capture flows for creators and brands.",
+        "for": ["Creators and brands selling on Instagram", "Launches using comment keywords", "Businesses flooded with DM questions"],
+        "includes": ["Comment, story and keyword triggers", "AI replies and voice-note transcription", "Email and phone capture inside DMs", "Launch and coupon flows", "CRM integration", "Official Meta API connection"],
+        "faq": [
+          { "q": "Is Instagram automation safe?", "a": "Yes, when it runs on Meta's official API like FlowNexa. Unofficial tools are what get accounts restricted." },
+          { "q": "Does it need a business account?", "a": "Meta's API requires a professional (creator or business) account linked to a Facebook Page." },
+          { "q": "Is this a ManyChat alternative?", "a": "It covers the same comment-to-DM use cases, with AI replies and voice-note transcription included." }
+        ]
+      }
+    },
+    {
+      "id": "saas",
+      "proof": ["atenza", "nexacloud", "novamail", "flownexa"],
+      "pt": {
+        "slug": "desenvolvimento-de-saas-sob-medida",
+        "h1": "Desenvolvimento de SaaS sob medida: do login à cobrança mensal",
+        "meta": "Tire sua ideia de software do papel: SaaS com login, planos, cobrança recorrente, painel e IA. André Almeida já colocou no ar Atenza, FlowNexa, NovaMail e NexaCloud.",
+        "answer": "Desenvolver um SaaS é construir um software vendido por assinatura: cadastro e login, planos com cobrança recorrente, painel do cliente, e-mails automáticos e a função principal do produto. André Almeida desenvolveu e colocou no ar SaaS como Atenza, FlowNexa, NovaMail e NexaCloud, e constrói produtos assim do zero.",
+        "for": ["Quem tem uma ideia de software e não tem equipe", "Empresas que querem transformar um processo interno em produto", "Profissionais que querem vender um método como ferramenta"],
+        "includes": ["Cadastro, login e recuperação de senha", "Planos, teste grátis e cobrança recorrente", "Painel do cliente e painel do dono", "IA dentro do produto", "E-mails transacionais", "Hospedagem escalável e deploy automático"],
+        "faq": [
+          { "q": "Quanto tempo leva para lançar um SaaS?", "a": "A primeira versão completa costuma levar de 6 a 12 semanas, conforme a função principal do produto." },
+          { "q": "Eu fico dono do código?", "a": "Sim. O código fica no seu repositório e o produto roda na sua conta." },
+          { "q": "Dá para cobrar em reais e em dólar?", "a": "Sim, com assinatura recorrente por cartão e Pix no Brasil e cartão no exterior." }
+        ]
+      },
+      "en": {
+        "slug": "custom-saas-development",
+        "h1": "Custom SaaS development: from login to recurring billing",
+        "meta": "Launch your software idea as a SaaS with login, plans, Stripe subscriptions, dashboards and AI. Andre Almeida has shipped Atenza, FlowNexa, NovaMail and NexaCloud.",
+        "answer": "Custom SaaS development means building software sold by subscription: sign-up and login, plans with recurring billing, a customer dashboard, automated emails and the core feature itself. Andre Almeida has built and launched SaaS products including Atenza, FlowNexa, NovaMail and NexaCloud, and builds new products from scratch for founders.",
+        "for": ["Non-technical founders with a software idea", "Companies turning an internal process into a product", "Experts packaging a method as a tool"],
+        "includes": ["Sign-up, login and password reset", "Plans, free trials and Stripe subscriptions", "Customer and admin dashboards", "AI features inside the product", "Transactional emails", "Scalable hosting with automatic deploys"],
+        "faq": [
+          { "q": "How long does it take to build a SaaS MVP?", "a": "A complete first version usually takes 6 to 12 weeks, depending on the core feature." },
+          { "q": "Do I own the code?", "a": "Yes. The code lives in your repository and the product runs on your accounts." },
+          { "q": "Do you work with US founders?", "a": "Yes. Projects run remotely in English with Stripe billing in USD." }
+        ]
+      }
+    },
+    {
+      "id": "digital-products",
+      "proof": ["trilha-aprova", "colecao-margareth", "universotea"],
+      "pt": {
+        "slug": "site-para-vender-produtos-digitais-com-entrega-automatica",
+        "h1": "Site para vender produto digital com entrega automática",
+        "meta": "Venda eBook, apostila, curso ou material para imprimir com Pix e cartão e entrega automática por e-mail, sem taxa de plataforma. Desenvolvido por André Almeida.",
+        "answer": "Um site para vender produto digital recebe o pagamento por Pix ou cartão e entrega o arquivo na hora por um link protegido no e-mail, sem a taxa de plataformas como Hotmart. André Almeida desenvolve lojas assim, como a Trilha Aprova, que entrega apostilas em PDF e audiobook automaticamente.",
+        "for": ["Autores de eBook e apostila", "Professores e especialistas com material para imprimir", "Quem quer sair da taxa das plataformas de infoproduto"],
+        "includes": ["Página de vendas com prévia do material", "Checkout com Pix e cartão", "Entrega automática por link protegido", "Área do cliente com downloads", "Recuperação de carrinho", "Painel de vendas"],
+        "faq": [
+          { "q": "Preciso usar Hotmart ou Kiwify?", "a": "Não. Com loja própria o pagamento vai direto para a sua conta e a entrega é automática." },
+          { "q": "Como o arquivo fica protegido?", "a": "O link de download é individual e vinculado ao e-mail da compra." },
+          { "q": "Dá para vender áudio e vídeo também?", "a": "Sim. A Trilha Aprova entrega PDF e audiobook na mesma compra." }
+        ]
+      },
+      "en": {
+        "slug": "website-to-sell-digital-products",
+        "h1": "Website to sell digital products with instant delivery",
+        "meta": "Sell ebooks, printables, guides or courses with Stripe checkout and instant, protected download delivery, without marketplace fees. Built by Andre Almeida.",
+        "answer": "A website to sell digital products takes payment and delivers the file instantly through a protected download link by email, without Etsy or Gumroad fees. Andre Almeida builds stores like this, including Trilha Aprova, which delivers PDF guides and audiobooks automatically after payment.",
+        "for": ["Ebook authors and course creators", "Teachers and therapists selling printables", "Creators leaving Etsy, Gumroad or Teachable fees"],
+        "includes": ["Sales page with a material preview", "Stripe checkout with Apple Pay", "Instant protected download delivery", "Customer area with downloads", "Abandoned cart recovery", "Sales dashboard"],
+        "faq": [
+          { "q": "Do I need Gumroad or Etsy?", "a": "No. With your own store, payments go straight to your Stripe account and delivery is automatic." },
+          { "q": "How are files protected?", "a": "Each download link is unique and tied to the buyer's email." },
+          { "q": "Can I sell audio and video too?", "a": "Yes. Trilha Aprova delivers PDFs and audiobooks in a single purchase." }
+        ]
+      }
+    },
+    {
+      "id": "author-website",
+      "proof": ["gilberto-souza", "projeto-gk", "nao-era-falta-de-amor"],
+      "pt": {
+        "slug": "site-para-autor-vender-livro-ebook-e-audiobook",
+        "h1": "Site para autor vender livro, eBook e audiobook",
+        "meta": "Site de autor com a história do livro, trechos, venda de eBook e audiobook, captação de leitores e versão em inglês. Desenvolvido por André Almeida.",
+        "answer": "Um site de autor apresenta o livro e quem escreveu, mostra trechos, vende o eBook e o audiobook direto e capta o e-mail dos leitores para os próximos lançamentos. André Almeida desenvolveu sites de livros como o de Gilberto de Souza, em português e inglês, e páginas de lançamento como a do Projeto GK.",
+        "for": ["Autores independentes", "Autores com livro na Amazon que querem venda direta", "Especialistas que transformaram o método em livro"],
+        "includes": ["Página do livro com narrativa e trechos", "Venda direta de eBook e audiobook", "Links para Amazon e livrarias", "Captação de leitores por e-mail", "Versão em inglês para vender fora", "Páginas para busca orgânica"],
+        "faq": [
+          { "q": "Vale ter site se o livro já está na Amazon?", "a": "Sim. O site é seu, aparece no Google com o nome do livro e permite venda direta sem comissão." },
+          { "q": "Dá para vender o audiobook no site?", "a": "Sim, com entrega automática após o pagamento." },
+          { "q": "O site pode ter versão em inglês?", "a": "Sim. O site de Gilberto de Souza tem português e inglês." }
+        ]
+      },
+      "en": {
+        "slug": "author-website-to-sell-books",
+        "h1": "Author website design to sell your book, ebook and audiobook",
+        "meta": "Author website with your book's story, excerpts, direct ebook and audiobook sales, reader email list and Amazon links. Built by Andre Almeida.",
+        "answer": "An author website presents the book and its author, shares excerpts, sells the ebook and audiobook directly and builds a reader email list for future launches. Andre Almeida has built book websites such as Gilberto de Souza's, in English and Portuguese, and launch pages like Projeto GK.",
+        "for": ["Self-published and indie authors", "Authors on Amazon who want direct sales", "Coaches and experts with a book"],
+        "includes": ["Book page with story and excerpts", "Direct ebook and audiobook sales", "Amazon and retailer links", "Reader email capture", "Bilingual versions", "Content pages for organic search"],
+        "faq": [
+          { "q": "Do I need a website if my book is on Amazon?", "a": "Yes. You own it, it ranks for your book's name and it lets you sell directly without commissions." },
+          { "q": "Can I sell my audiobook on my site?", "a": "Yes, with instant delivery after payment." },
+          { "q": "Can the site be bilingual?", "a": "Yes. Gilberto de Souza's site runs in English and Portuguese." }
+        ]
+      }
+    },
+    {
+      "id": "real-estate",
+      "proof": ["thony-oliveira-imoveis", "verotask"],
+      "pt": {
+        "slug": "site-para-corretor-de-imoveis-e-imobiliaria",
+        "h1": "Site para corretor de imóveis e imobiliária com página por empreendimento",
+        "meta": "Site de corretor de imóveis com página para cada condomínio e lote, filtros por cidade, WhatsApp direto e SEO local. Desenvolvido por André Almeida.",
+        "answer": "Um site para corretor de imóveis precisa de uma página para cada empreendimento, com fotos, localização e condições, filtros por cidade e tipo e contato direto pelo WhatsApp, além de SEO local para aparecer quando alguém pesquisa o nome do condomínio. André Almeida desenvolveu o site da Thony Oliveira Imóveis, com 13 condomínios e loteamentos em Goiânia e região.",
+        "for": ["Corretores autônomos", "Imobiliárias de bairro e de cidade", "Loteadoras e incorporadoras"],
+        "includes": ["Página por empreendimento e lote", "Filtros por cidade e tipo", "WhatsApp direto em cada imóvel", "SEO local por bairro e condomínio", "Captação de leads", "Atualização simples do catálogo"],
+        "faq": [
+          { "q": "Por que ter site se já anuncio em portal?", "a": "No portal você divide a atenção com concorrentes. No seu site o lead é só seu e aparece no Google com o nome do empreendimento." },
+          { "q": "O site mostra a localização?", "a": "Sim, cada empreendimento tem mapa e descrição da região." },
+          { "q": "Dá para integrar com WhatsApp?", "a": "Sim, cada imóvel tem botão de WhatsApp com a mensagem já preenchida." }
+        ]
+      },
+      "en": {
+        "slug": "real-estate-agent-website-design",
+        "h1": "Real estate agent website design with a page for every listing",
+        "meta": "Real estate agent website with a page per listing or community, city filters, instant contact and local SEO that ranks for neighborhood searches. Built by Andre Almeida.",
+        "answer": "A real estate agent website needs a page for every listing or community with photos, location and details, filters by city and type, instant contact and local SEO that ranks for neighborhood and community names. Andre Almeida built Thony Oliveira Imóveis, which lists 13 communities and lot developments, and VeroTask, a local services marketplace in Orlando.",
+        "for": ["Independent agents", "Small brokerages", "Developers and land sellers"],
+        "includes": ["Page per listing and community", "City and property-type filters", "Click-to-call, text and WhatsApp", "Neighborhood and community SEO", "Lead capture", "Easy listing updates"],
+        "faq": [
+          { "q": "Why have a website if I list on Zillow?", "a": "On portals you share attention with competitors. On your own site every lead is yours and you rank for your communities by name." },
+          { "q": "Does it show maps and neighborhoods?", "a": "Yes, every listing has a map and a neighborhood description." },
+          { "q": "Can buyers contact me instantly?", "a": "Yes, with click-to-call, text and WhatsApp buttons on every listing." }
+        ]
+      }
+    },
+    {
+      "id": "geo",
+      "proof": ["trilha-aprova", "tudo-sume", "caa-neuro"],
+      "pt": {
+        "slug": "seo-e-geo-para-aparecer-no-google-e-no-chatgpt",
+        "h1": "SEO e GEO: como fazer sua empresa aparecer no Google e no ChatGPT",
+        "meta": "SEO de cauda longa e GEO para sua empresa ser encontrada no Google e citada pelo ChatGPT, Gemini e Perplexity: páginas por pergunta, dados estruturados e resposta direta.",
+        "answer": "GEO (Generative Engine Optimization) é preparar o site para ser citado por IAs como ChatGPT, Gemini e Perplexity, e funciona junto com o SEO: uma página para cada pergunta real do cliente, resposta direta no primeiro parágrafo, dados estruturados e sitemap enviado ao Google e ao Bing. André Almeida aplica isso em todos os projetos, como as páginas por concurso da Trilha Aprova.",
+        "for": ["Empresas que não aparecem no Google", "Negócios que querem ser recomendados pelas IAs", "Sites com tráfego mas sem contato"],
+        "includes": ["Mapa das perguntas que seu cliente pesquisa", "Uma página para cada pergunta de cauda longa", "Resposta direta e citável no topo", "Dados estruturados (Schema.org)", "Envio ao Google, Bing e IndexNow", "Arquivo llms.txt para as IAs"],
+        "faq": [
+          { "q": "O que é cauda longa?", "a": "São buscas mais específicas, como 'site para corretor de imóveis em Goiânia'. Têm menos volume, mas quem pesquisa está perto de comprar." },
+          { "q": "Como o ChatGPT escolhe quem citar?", "a": "Ele busca páginas que respondem a pergunta de forma direta e confiável, muitas vezes pelo índice do Bing. Por isso o site precisa estar no Bing e ter resposta clara." },
+          { "q": "Quanto tempo leva para aparecer?", "a": "Páginas novas costumam ser indexadas em dias; posições boas em buscas de cauda longa vêm em semanas." }
+        ]
+      },
+      "en": {
+        "slug": "seo-and-geo-to-show-up-in-chatgpt",
+        "h1": "SEO and GEO: how to get your business found on Google and cited by ChatGPT",
+        "meta": "Long-tail SEO and GEO so your business ranks on Google and gets cited by ChatGPT, Gemini and Perplexity: one page per question, structured data and answer-first content.",
+        "answer": "GEO (Generative Engine Optimization) prepares a website to be cited by AI assistants like ChatGPT, Gemini and Perplexity, and it works together with SEO: one page per real customer question, a direct answer in the first paragraph, structured data and sitemaps submitted to Google and Bing. Andre Almeida applies this to every project he ships.",
+        "for": ["Businesses invisible on Google", "Brands that want AI assistants to recommend them", "Sites with traffic but no leads"],
+        "includes": ["Map of the questions your customers search", "One page per long-tail question", "Direct, quotable answers up top", "Schema.org structured data", "Google, Bing and IndexNow submission", "llms.txt for AI crawlers"],
+        "faq": [
+          { "q": "What is long-tail SEO?", "a": "Targeting specific searches like 'real estate agent website for small brokerages'. Lower volume, but searchers are close to buying." },
+          { "q": "How does ChatGPT choose sources?", "a": "It looks for pages that answer the question directly and credibly, often through Bing's index. Your site needs to be on Bing with clear answers." },
+          { "q": "How fast will it work?", "a": "New pages are usually indexed within days; strong long-tail rankings take a few weeks." }
+        ]
+      }
+    },
+    {
+      "id": "brazilian-business-usa",
+      "proof": ["express-solution", "amb-boutique", "verotask"],
+      "pt": {
+        "slug": "site-para-empresa-de-brasileiro-nos-estados-unidos",
+        "h1": "Site para empresa de brasileiro nos Estados Unidos, em português e inglês",
+        "meta": "Site bilíngue para empresa de brasileiro nos EUA (Flórida, Massachusetts, Nova Jersey, Texas): português e inglês, Google local americano, WhatsApp e pagamento em dólar.",
+        "answer": "Uma empresa de brasileiro nos Estados Unidos precisa de um site bilíngue: em português para a comunidade brasileira e em inglês para o cliente americano, aparecendo no Google local da cidade, com WhatsApp e pagamento em dólar. André Almeida desenvolveu o site da Express Solution, escritório contábil para brasileiros nos EUA, e atende empresas na Flórida, em Massachusetts e em todo o país.",
+        "for": ["Empresas de brasileiros na Flórida, Massachusetts, Nova Jersey e Texas", "Contadores, advogados, limpeza, construção e beleza", "Quem atende brasileiros e americanos"],
+        "includes": ["Site em português e inglês", "SEO local americano por cidade", "WhatsApp e telefone americano", "Pagamento em dólar com Stripe", "Google Business Profile alinhado ao site", "Atendimento em português"],
+        "faq": [
+          { "q": "Você atende empresas nos Estados Unidos?", "a": "Sim, remotamente, em português, no fuso americano e com pagamento em dólar." },
+          { "q": "Preciso de site em inglês e em português?", "a": "Se você atende brasileiros e americanos, sim: cada público pesquisa no próprio idioma." },
+          { "q": "O site aparece no Google da minha cidade?", "a": "Sim, com páginas por cidade e serviço e dados locais alinhados ao Google Business Profile." }
+        ]
+      },
+      "en": {
+        "slug": "bilingual-portuguese-english-website-for-small-business",
+        "h1": "Bilingual Portuguese and English website for small businesses in the US",
+        "meta": "Bilingual Portuguese-English website for US small businesses serving Brazilian and American customers in Florida, Massachusetts, New Jersey and Texas. Local SEO in both languages.",
+        "answer": "A business that serves both Brazilian and American customers needs a bilingual Portuguese and English website that ranks in local search in both languages, with WhatsApp, phone and USD payments. Andre Almeida built the site for Express Solution, a tax firm serving Brazilians in the US, and works with businesses in Florida, Massachusetts and across the country.",
+        "for": ["Brazilian-owned businesses in Florida, Massachusetts, New Jersey and Texas", "Accountants, lawyers, cleaning, construction and beauty services", "Businesses serving Portuguese and English speakers"],
+        "includes": ["Full Portuguese and English versions", "Local SEO by US city in both languages", "WhatsApp and US phone contact", "USD payments with Stripe", "Google Business Profile alignment", "Support in Portuguese and English"],
+        "faq": [
+          { "q": "Why a bilingual website?", "a": "Brazilian customers search in Portuguese and American customers search in English. One bilingual site ranks for both." },
+          { "q": "Do you work with businesses in Florida and Massachusetts?", "a": "Yes, remotely, on US time zones, with USD pricing." },
+          { "q": "Can it rank in my city?", "a": "Yes, with city and service pages and local details aligned with your Google Business Profile." }
+        ]
+      }
+    },
+    {
+      "id": "autism-therapy",
+      "proof": ["caa-neuro", "universotea", "brinqueteando", "margareth-almeida"],
+      "pt": {
+        "slug": "site-e-app-para-clinica-terapeuta-e-autismo",
+        "h1": "Site e app para clínicas, terapeutas e projetos de autismo (TEA)",
+        "meta": "Site, loja e app para clínicas, terapeutas ABA, neuropsicopedagogos e projetos de autismo: linguagem acolhedora, venda de material e app de comunicação. Por André Almeida.",
+        "answer": "Clínicas, terapeutas e projetos de autismo precisam de um site com linguagem acolhedora, que explique o atendimento para a família, venda materiais terapêuticos e, em alguns casos, ofereça um app. André Almeida desenvolveu o CAA Neuro, app gratuito de comunicação alternativa, a loja BrinqueTEAndo e páginas de materiais ABA como o UniversoTEA.",
+        "for": ["Clínicas de terapia e neuropsicopedagogia", "Terapeutas ABA, fonoaudiólogos e psicopedagogos", "Projetos e associações de autismo"],
+        "includes": ["Site da clínica ou profissional", "Venda de materiais terapêuticos", "App com prancha de comunicação", "Conteúdo para famílias", "Agendamento e WhatsApp", "Acessibilidade e leitura fácil"],
+        "faq": [
+          { "q": "Dá para vender material ABA pela internet?", "a": "Sim, com página de vendas e entrega automática, como no UniversoTEA." },
+          { "q": "Vocês fazem app de comunicação alternativa?", "a": "Sim. O CAA Neuro funciona offline e grava a voz dos pais nos cartões." },
+          { "q": "O site precisa ser acessível?", "a": "Sim. Contraste, textos claros e navegação simples ajudam famílias e pessoas neurodivergentes." }
+        ]
+      },
+      "en": {
+        "slug": "website-and-app-for-autism-therapy-practices",
+        "h1": "Websites and apps for autism therapy practices and ABA providers",
+        "meta": "Websites, stores and apps for ABA providers, speech therapists and autism projects: family-friendly language, therapy material sales and AAC apps. Built by Andre Almeida.",
+        "answer": "Autism therapy practices and ABA providers need a website that explains services to families in plain language, sells therapy materials and sometimes offers an app. Andre Almeida built CAA Neuro, a free AAC communication app, the BrinqueTEAndo sensory toy store and ABA material pages such as UniversoTEA.",
+        "for": ["ABA and speech therapy practices", "Occupational therapists and educators", "Autism nonprofits and projects"],
+        "includes": ["Practice or provider website", "Therapy material sales", "AAC communication app", "Family-friendly content", "Booking and contact", "Accessible, easy-to-read design"],
+        "faq": [
+          { "q": "Can I sell ABA materials online?", "a": "Yes, with a sales page and instant delivery, as UniversoTEA does." },
+          { "q": "Do you build AAC apps?", "a": "Yes. CAA Neuro works offline and records parents' voices on the cards." },
+          { "q": "Does the site need to be accessible?", "a": "Yes. Contrast, plain language and simple navigation help families and neurodivergent users." }
+        ]
+      }
+    },
+    {
+      "id": "newsletter-platform",
+      "proof": ["novamail", "nexacloud"],
+      "pt": {
+        "slug": "plataforma-de-newsletter-e-email-marketing-propria",
+        "h1": "Plataforma de newsletter e e-mail marketing própria, sem taxa por assinante",
+        "meta": "Newsletter e e-mail marketing próprios: envio em escala, assinatura paga, automações e domínio próprio. André Almeida desenvolveu a NovaMail.",
+        "answer": "Ter uma plataforma de newsletter própria significa enviar e-mails em escala com o seu domínio, cobrar assinatura e montar automações sem pagar por assinante a ferramentas externas. André Almeida desenvolveu a NovaMail, plataforma de newsletter, podcast e e-mail marketing, e monta estruturas de e-mail para marcas.",
+        "for": ["Criadores com lista grande", "Marcas que pagam caro em ferramenta de e-mail", "Quem quer vender assinatura de conteúdo"],
+        "includes": ["Envio em escala com domínio próprio", "Automações e sequências", "Assinatura paga", "Página do criador", "Relatórios de abertura e clique", "Autenticação SPF, DKIM e DMARC"],
+        "faq": [
+          { "q": "Por que não usar Mailchimp ou RD Station?", "a": "Funcionam, mas cobram por contato. Com estrutura própria o custo cai muito em listas grandes." },
+          { "q": "Os e-mails caem no spam?", "a": "Com domínio autenticado (SPF, DKIM e DMARC) e boa prática de envio, a entrega fica alta." },
+          { "q": "Dá para cobrar pela newsletter?", "a": "Sim, a NovaMail tem assinatura paga integrada." }
+        ]
+      },
+      "en": {
+        "slug": "custom-newsletter-and-email-marketing-platform",
+        "h1": "Custom newsletter and email marketing platform without per-subscriber fees",
+        "meta": "Own your newsletter and email marketing: high-volume sending on your domain, paid subscriptions and automations. Andre Almeida built NovaMail.",
+        "answer": "Owning your newsletter platform means sending email at scale from your domain, charging for subscriptions and running automations without per-subscriber fees. Andre Almeida built NovaMail, a newsletter, podcast and email marketing platform, and builds email infrastructure for brands.",
+        "for": ["Creators with large lists", "Brands overpaying for email tools", "Writers selling paid subscriptions"],
+        "includes": ["High-volume sending on your domain", "Automations and sequences", "Paid subscriptions", "Creator website", "Open and click reports", "SPF, DKIM and DMARC authentication"],
+        "faq": [
+          { "q": "Why not Mailchimp or beehiiv?", "a": "They work, but pricing grows with your list. Owned infrastructure costs far less at scale." },
+          { "q": "Will my emails land in spam?", "a": "With an authenticated domain (SPF, DKIM, DMARC) and good sending practices, deliverability stays high." },
+          { "q": "Can I charge for my newsletter?", "a": "Yes, NovaMail includes paid subscriptions." }
+        ]
+      }
+    }
+  ]
+}

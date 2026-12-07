@@ -9,6 +9,7 @@ import { useGSAP } from "@gsap/react"
 import { Analytics } from "@/lib/analytics"
 import { SITE_CONFIG } from "@/lib/constants"
 import { caseUrl, host, projects, shot, type Lang } from "@/lib/work"
+import { solutions, solCopy, solUrl } from "@/lib/solutions"
 import "./machine-home.css"
 
 gsap.registerPlugin(useGSAP)
@@ -38,10 +39,10 @@ const copy = {
     ticker: ["Sites para empresas", "Lojas virtuais", "Atendimento com IA", "Automação de Instagram", "Pix e cartão", "Assinaturas", "SEO e GEO", "Apps", "Hospedagem"],
     whoEyebrow: "Para quem é", whoH: "Você tem um negócio.", whoEm: "Eu monto a parte da internet que vende.",
     who: [
-      { h: "Empresas e prestadores de serviço", p: "Para ser encontrado e atender rápido, sem perder cliente no WhatsApp.", li: ["Site que aparece no Google", "Atendente com IA 24 horas", "Agenda e orçamento online"], ex: "thony-oliveira-imoveis" },
-      { h: "Lojas e marcas", p: "Para vender todo dia com loja própria, sem depender só de marketplace.", li: ["Loja com Pix, cartão e frete", "Carrinho abandonado e e-mails", "Produtos no Google Shopping"], ex: "amb-boutique" },
-      { h: "Autores e especialistas", p: "Para vender livro, curso ou material digital com entrega automática.", li: ["Página de vendas com narrativa", "PDF e áudio entregues na hora", "Captação de e-mails"], ex: "trilha-aprova" },
-      { h: "Quem tem uma ideia de app", p: "Para tirar o produto do papel com login, plano e cobrança mensal.", li: ["SaaS com assinatura", "Painel do cliente", "Agentes de IA no produto"], ex: "atenza" },
+      { h: "Empresas e prestadores de serviço", p: "Para ser encontrado e atender rápido, sem perder cliente no WhatsApp.", li: ["Site que aparece no Google", "Atendente com IA 24 horas", "Agenda e orçamento online"], ex: "thony-oliveira-imoveis", sol: "business-website" },
+      { h: "Lojas e marcas", p: "Para vender todo dia com loja própria, sem depender só de marketplace.", li: ["Loja com Pix, cartão e frete", "Carrinho abandonado e e-mails", "Produtos no Google Shopping"], ex: "amb-boutique", sol: "online-store" },
+      { h: "Autores e especialistas", p: "Para vender livro, curso ou material digital com entrega automática.", li: ["Página de vendas com narrativa", "PDF e áudio entregues na hora", "Captação de e-mails"], ex: "trilha-aprova", sol: "digital-products" },
+      { h: "Quem tem uma ideia de app", p: "Para tirar o produto do papel com login, plano e cobrança mensal.", li: ["SaaS com assinatura", "Painel do cliente", "Agentes de IA no produto"], ex: "atenza", sol: "saas" },
     ],
     live: "No ar:",
     howEyebrow: "Como funciona", howH: "Três etapas.", howEm: "Você só precisa da primeira.",
@@ -74,10 +75,10 @@ const copy = {
     ticker: ["Business websites", "Online stores", "AI customer service", "Instagram automation", "Payments", "Subscriptions", "SEO & GEO", "Apps", "Hosting"],
     whoEyebrow: "Who it is for", whoH: "You have a business.", whoEm: "I build the online part that sells.",
     who: [
-      { h: "Businesses and service providers", p: "Get found and reply fast, without losing customers on WhatsApp.", li: ["A site that ranks on Google", "24/7 AI assistant", "Online booking and quotes"], ex: "thony-oliveira-imoveis" },
-      { h: "Stores and brands", p: "Sell every day on your own store, not only on marketplaces.", li: ["Store with card, Pix and shipping", "Abandoned cart and emails", "Products on Google Shopping"], ex: "amb-boutique" },
-      { h: "Authors and experts", p: "Sell a book, course or digital product with automatic delivery.", li: ["Story-driven sales page", "PDF and audio delivered instantly", "Email capture"], ex: "trilha-aprova" },
-      { h: "Anyone with an app idea", p: "Launch the product with login, plans and monthly billing.", li: ["Subscription SaaS", "Customer dashboard", "AI agents inside the product"], ex: "atenza" },
+      { h: "Businesses and service providers", p: "Get found and reply fast, without losing customers on WhatsApp.", li: ["A site that ranks on Google", "24/7 AI assistant", "Online booking and quotes"], ex: "thony-oliveira-imoveis", sol: "business-website" },
+      { h: "Stores and brands", p: "Sell every day on your own store, not only on marketplaces.", li: ["Store with card, Pix and shipping", "Abandoned cart and emails", "Products on Google Shopping"], ex: "amb-boutique", sol: "online-store" },
+      { h: "Authors and experts", p: "Sell a book, course or digital product with automatic delivery.", li: ["Story-driven sales page", "PDF and audio delivered instantly", "Email capture"], ex: "trilha-aprova", sol: "digital-products" },
+      { h: "Anyone with an app idea", p: "Launch the product with login, plans and monthly billing.", li: ["Subscription SaaS", "Customer dashboard", "AI agents inside the product"], ex: "atenza", sol: "saas" },
     ],
     live: "Live:",
     howEyebrow: "How it works", howH: "Three steps.", howEm: "You only need the first one.",
@@ -230,9 +231,10 @@ export function MachineHome() {
       <section className="light"><div className="wrap">
         <div className="sec-head"><p className="eyebrow">{c.whoEyebrow}</p><h2>{c.whoH} <em>{c.whoEm}</em></h2></div>
         <div className="who">
-          {c.who.map(w => { const p = byslug(w.ex); return (
+          {c.who.map(w => { const p = byslug(w.ex); const sol = solutions.find(x => x.id === w.sol); return (
             <article key={w.h}><h3>{w.h}</h3><p>{w.p}</p><ul>{w.li.map(l => <li key={l}>{l}</li>)}</ul>
-              <p className="ex">{c.live} <Link href={caseUrl(p.slug, lang)}>{p.name}</Link></p></article>
+              <p className="ex">{c.live} <Link href={caseUrl(p.slug, lang)}>{p.name}</Link></p>
+              {sol && <p className="ex"><Link href={solUrl(sol, lang)}>{solCopy(sol, lang).h1}</Link></p>}</article>
           ) })}
         </div>
       </div></section>
