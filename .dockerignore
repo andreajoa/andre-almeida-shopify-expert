@@ -1,0 +1,6 @@
+node_modules
+.next
+.git
+.vercel
+build-log.txt
+*.backup-before-resend

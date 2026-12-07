@@ -4,6 +4,8 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts")
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // NexaCloud: a imagem Docker roda o servidor standalone (node server.js).
+  ...(process.env.NEXT_STANDALONE ? { output: "standalone" } : {}),
   images: {
     formats: ["image/avif", "image/webp"],
     qualities: [75, 80],
