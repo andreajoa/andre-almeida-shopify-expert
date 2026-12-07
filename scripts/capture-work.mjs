@@ -23,7 +23,24 @@ for (const p of projects) {
       await page.goto(p.url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => page.waitForLoadState("load"))
       await page.addStyleTag({ content: hide }).catch(() => {})
       await page.evaluate(() => window.scrollTo(0, 0))
-      await page.waitForTimeout(3500)
+      await page.waitForTimeout(4500)
+      // Fecha pop-ups, boas-vindas e avisos: Esc, botões de fechar e remoção de camadas fixas que cobrem a tela.
+      await page.keyboard.press("Escape").catch(() => {})
+      await page.evaluate(() => {
+        const vw = innerWidth, vh = innerHeight
+        document.querySelectorAll('[role=dialog],[aria-modal=true],dialog[open]').forEach(el => el.remove())
+        for (const el of document.querySelectorAll("body *")) {
+          const cs = getComputedStyle(el)
+          if (cs.position !== "fixed" && cs.position !== "sticky") continue
+          const r = el.getBoundingClientRect()
+          const covers = r.width * r.height > vw * vh * 0.25
+          const bottomBar = cs.position === "fixed" && r.top > vh * 0.55 && r.width > vw * 0.5
+          const isNav = r.top <= 1 && r.height < 140
+          if (!isNav && (covers || bottomBar)) el.remove()
+        }
+        document.documentElement.style.overflow = "auto"; document.body.style.overflow = "auto"
+      }).catch(() => {})
+      await page.waitForTimeout(600)
       const png = await page.screenshot({ type: "png" })
       await sharp(png).resize({ width: v.out }).webp({ quality: 78 }).toFile(`public/work/${p.slug}${v.suffix}.webp`)
       console.log("ok", p.slug + v.suffix)
