@@ -1,5 +1,5 @@
-import { PremiumHome } from "@/components/home/PremiumHome"
+import { MachineHome } from "@/components/home/MachineHome"
 
 export default function HomePage() {
-  return <PremiumHome />
+  return <MachineHome />
 }
