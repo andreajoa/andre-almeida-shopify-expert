@@ -1,10 +1,11 @@
 import { MetadataRoute } from "next"
+import { projects } from "@/lib/work"
 
 const baseUrl = "https://andre-almeida.online"
 const lastModified = new Date()
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = [
+  const routes: { path: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }[] = [
     { path: "", priority: 1, changeFrequency: "weekly" as const },
     { path: "/websites-ecommerce", priority: 1, changeFrequency: "monthly" as const },
     { path: "/website-para-empresas", priority: .95, changeFrequency: "monthly" as const },
@@ -21,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/privacy-policy", priority: .2, changeFrequency: "yearly" as const },
     { path: "/terms-of-service", priority: .2, changeFrequency: "yearly" as const },
   ]
+  for (const p of projects) routes.push({ path: `/portfolio/${p.slug}`, priority: p.featured ? .8 : .7, changeFrequency: "monthly" as const })
   const locales = ["pt-BR", "en"]
   return routes.flatMap(({ path, priority, changeFrequency }) => locales.map(locale => ({ url: `${baseUrl}/${locale}${path}`, lastModified, changeFrequency, priority, alternates: { languages: { "pt-BR": `${baseUrl}/pt-BR${path}`, en: `${baseUrl}/en${path}` } } })))
 }

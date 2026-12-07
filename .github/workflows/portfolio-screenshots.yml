@@ -1,0 +1,53 @@
+name: Portfolio screenshots
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Slugs separados por vírgula (vazio = todos)"
+        required: false
+  push:
+    paths:
+      - src/data/work.json
+      - scripts/capture-work.mjs
+      - .github/workflows/portfolio-screenshots.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-screenshots-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar Playwright e sharp (fora do projeto)
+        run: |
+          mkdir -p /tmp/cap && cd /tmp/cap && npm init -y >/dev/null
+          npm i playwright@1.49.1 sharp@0.33.5
+          npx playwright install --with-deps chromium
+      - name: Capturar telas
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+          NODE_PATH: /tmp/cap/node_modules
+        run: |
+          cp scripts/capture-work.mjs /tmp/cap/capture.mjs
+          cd /tmp/cap && ln -s "$GITHUB_WORKSPACE/src" src && mkdir -p "$GITHUB_WORKSPACE/public/work" && ln -s "$GITHUB_WORKSPACE/public" public
+          node capture.mjs
+      - name: Gravar imagens na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add public/work
+          if git diff --cached --quiet; then echo "sem mudanças"; exit 0; fi
+          git commit -m "chore(portfolio): capturas das telas dos projetos"
+          git push

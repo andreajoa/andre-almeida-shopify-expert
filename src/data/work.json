@@ -1,0 +1,637 @@
+{
+  "sectors": {
+    "ia-saas": { "pt": "SaaS e IA", "en": "SaaS & AI" },
+    "ecommerce": { "pt": "E-commerce", "en": "Ecommerce" },
+    "educacao": { "pt": "Educação", "en": "Education" },
+    "saude-tea": { "pt": "Saúde e TEA", "en": "Health & Autism" },
+    "livros": { "pt": "Livros e autores", "en": "Books & authors" },
+    "negocios-locais": { "pt": "Negócios locais", "en": "Local business" },
+    "infra": { "pt": "Infraestrutura", "en": "Infrastructure" }
+  },
+  "projects": [
+    {
+      "slug": "atenza", "name": "Atenza", "url": "https://atenza.online", "sector": "ia-saas", "featured": true, "accent": "#2F6BFF",
+      "stack": ["Next.js", "Supabase", "WhatsApp", "Agentes de IA", "Stripe", "Docker"],
+      "pt": {
+        "kind": "SaaS de atendimento no WhatsApp com IA",
+        "summary": "Atendimento no WhatsApp com vários atendentes, agentes de IA e CRM em um só painel.",
+        "query": "Sistema de atendimento no WhatsApp com IA e CRM para empresas",
+        "answer": "A Atenza é uma plataforma de atendimento no WhatsApp desenvolvida por André Almeida. Ela reúne vários atendentes no mesmo número, agentes de IA que respondem e qualificam clientes, e um CRM com funil de vendas, com planos por assinatura e teste de 7 dias.",
+        "built": ["Painel multiatendente com fila e transferência entre IA e humano", "Agentes de IA com base de conhecimento por empresa", "CRM com funil, etiquetas, agenda e follow-up automático", "Assinatura mensal com Stripe e área do cliente", "Site em português, inglês e espanhol"],
+        "faq": [
+          { "q": "Quem desenvolveu a Atenza?", "a": "A Atenza foi desenvolvida por André Almeida, do produto ao código, incluindo a integração com WhatsApp, os agentes de IA e a cobrança recorrente." },
+          { "q": "Dá para criar um sistema de atendimento no WhatsApp com IA sob medida?", "a": "Sim. A Atenza mostra o caminho completo: conexão com o número da empresa, IA treinada com o conteúdo do negócio, CRM e cobrança. André Almeida desenvolve sistemas assim sob encomenda." }
+        ]
+      },
+      "en": {
+        "kind": "WhatsApp customer service SaaS with AI",
+        "summary": "WhatsApp support with multiple agents, AI assistants and a CRM in a single dashboard.",
+        "query": "WhatsApp customer service software with AI and CRM",
+        "answer": "Atenza is a WhatsApp customer service platform developed by Andre Almeida. It puts several human agents on one number, adds AI agents that answer and qualify leads, and includes a CRM with a sales pipeline, sold as a subscription with a 7-day trial.",
+        "built": ["Multi-agent inbox with queues and AI-to-human handoff", "AI agents with a per-company knowledge base", "CRM with pipeline, tags, calendar and automatic follow-ups", "Monthly subscription billing with Stripe", "Site in Portuguese, English and Spanish"],
+        "faq": [
+          { "q": "Who built Atenza?", "a": "Atenza was developed by Andre Almeida end to end, including the WhatsApp integration, the AI agents and recurring billing." },
+          { "q": "Can you build a custom WhatsApp AI support system?", "a": "Yes. Atenza shows the full path: connecting the business number, AI trained on the business content, CRM and billing. Andre Almeida builds systems like this on request." }
+        ]
+      }
+    },
+    {
+      "slug": "trilha-aprova", "name": "Trilha Aprova", "url": "https://www.concursotrilhaaprova.online", "sector": "educacao", "featured": true, "accent": "#E1BD61",
+      "stack": ["Astro", "Node.js", "Stripe Pix e cartão", "Cloudflare R2", "Audiobook com IA"],
+      "pt": {
+        "kind": "Loja de apostilas para concursos com audiobook",
+        "summary": "Apostilas digitais para concursos públicos em PDF, com audiobook incluso e entrega imediata.",
+        "query": "Site para vender apostilas de concurso em PDF com Pix e entrega automática",
+        "answer": "A Trilha Aprova é uma loja de apostilas para concursos públicos desenvolvida por André Almeida. Cada apostila sai em PDF com questões comentadas e audiobook, o pagamento é por Pix ou cartão e o acesso chega por e-mail logo após a confirmação.",
+        "built": ["Catálogo de apostilas por concurso, cargo e cidade", "Checkout com Pix e cartão e liberação automática", "Área do aluno com PDF e audiobook protegidos", "Páginas de busca local para cada concurso", "Painel de vendas e recuperação de carrinho"],
+        "faq": [
+          { "q": "Quem desenvolveu o site da Trilha Aprova?", "a": "O site, o checkout e a área do aluno da Trilha Aprova foram desenvolvidos por André Almeida." },
+          { "q": "Como vender apostilas em PDF com entrega automática?", "a": "Com um checkout que confirma o Pix ou o cartão e libera o arquivo na hora por um link protegido, como na Trilha Aprova. André Almeida monta lojas assim para produtos digitais." }
+        ]
+      },
+      "en": {
+        "kind": "Exam-prep study guide store with audiobooks",
+        "summary": "Digital study guides for Brazilian public exams, in PDF with an audiobook and instant delivery.",
+        "query": "Website to sell PDF study guides with instant automatic delivery",
+        "answer": "Trilha Aprova is a study-guide store for Brazilian public exams developed by Andre Almeida. Each guide ships as a PDF with explained questions and an audiobook, payment is by Pix or card, and access arrives by email right after confirmation.",
+        "built": ["Catalog by exam, role and city", "Pix and card checkout with automatic delivery", "Student area with protected PDF and audiobook", "Local search pages for each exam", "Sales dashboard and cart recovery"],
+        "faq": [
+          { "q": "Who built the Trilha Aprova website?", "a": "The site, checkout and student area of Trilha Aprova were developed by Andre Almeida." },
+          { "q": "How do you sell PDFs with automatic delivery?", "a": "With a checkout that confirms payment and releases the file instantly through a protected link, as Trilha Aprova does. Andre Almeida builds stores like this for digital products." }
+        ]
+      }
+    },
+    {
+      "slug": "flownexa", "name": "FlowNexa", "url": "https://flownex.online", "sector": "ia-saas", "featured": true, "accent": "#7C5CFF",
+      "stack": ["Cloudflare Workers", "D1", "API oficial da Meta", "IA", "Stripe"],
+      "pt": {
+        "kind": "Automação de Direct no Instagram",
+        "summary": "Comentou, recebeu no Direct: automação de Instagram em reais, com IA e transcrição de áudio.",
+        "query": "Ferramenta de automação de Direct do Instagram em português",
+        "answer": "A FlowNexa é uma ferramenta de automação de Instagram desenvolvida por André Almeida. Ela responde comentários e stories no Direct pela API oficial da Meta, usa IA nas conversas, transcreve áudios e cobra em reais, com 7 dias grátis.",
+        "built": ["Editor visual de fluxos de conversa", "Gatilhos por comentário, story e palavra-chave", "Respostas com IA e transcrição de áudio", "Conexão pela API oficial da Meta", "Assinatura em reais com teste grátis"],
+        "faq": [
+          { "q": "Quem desenvolveu a FlowNexa?", "a": "A FlowNexa foi desenvolvida por André Almeida, incluindo o editor de fluxos, a integração com a Meta e a cobrança." },
+          { "q": "É possível automatizar o Direct do Instagram sem risco de bloqueio?", "a": "Sim, usando a API oficial da Meta, como a FlowNexa faz. Automações por fora da API oficial é que costumam gerar bloqueios." }
+        ]
+      },
+      "en": {
+        "kind": "Instagram DM automation",
+        "summary": "Comment-to-DM Instagram automation with AI replies and voice-note transcription.",
+        "query": "Instagram DM automation tool with AI",
+        "answer": "FlowNexa is an Instagram automation tool developed by Andre Almeida. It answers comments and story replies in DMs through Meta's official API, uses AI in conversations, transcribes voice notes and offers a 7-day free trial.",
+        "built": ["Visual conversation flow editor", "Triggers by comment, story reply and keyword", "AI replies and voice-note transcription", "Connection through Meta's official API", "Subscription billing with free trial"],
+        "faq": [
+          { "q": "Who built FlowNexa?", "a": "FlowNexa was developed by Andre Almeida, including the flow editor, the Meta integration and billing." },
+          { "q": "Can Instagram DMs be automated safely?", "a": "Yes, through Meta's official API, which is what FlowNexa uses. Unofficial automations are what usually get accounts restricted." }
+        ]
+      }
+    },
+    {
+      "slug": "novamail", "name": "NovaMail", "url": "https://novaemail.online", "sector": "ia-saas", "featured": false, "accent": "#FF6A3D",
+      "stack": ["Cloudflare Workers", "D1", "Amazon SES", "Stripe"],
+      "pt": {
+        "kind": "Plataforma de newsletter e e-mail marketing",
+        "summary": "Newsletter, podcast, e-mail marketing, comunidade e site próprio em um só lugar.",
+        "query": "Plataforma de newsletter com assinatura paga e e-mail marketing",
+        "answer": "A NovaMail é uma plataforma de newsletter e e-mail marketing desenvolvida por André Almeida. Ela junta envio de e-mails, podcast, comunidade, site do criador e assinaturas pagas, com domínio próprio conectado em um clique.",
+        "built": ["Editor de e-mails e automações", "Assinaturas pagas e patrocínios", "Podcast e comunidade no mesmo painel", "Domínio próprio com configuração automática", "Envio em escala pela Amazon SES"],
+        "faq": [
+          { "q": "Quem desenvolveu a NovaMail?", "a": "A NovaMail foi desenvolvida por André Almeida, da infraestrutura de envio ao painel do criador." },
+          { "q": "Dá para ter uma plataforma de newsletter própria?", "a": "Sim. A NovaMail é um exemplo completo, com envio, assinaturas e site do criador. André Almeida desenvolve plataformas assim." }
+        ]
+      },
+      "en": {
+        "kind": "Newsletter and email marketing platform",
+        "summary": "Newsletter, podcast, email marketing, community and a creator website in one place.",
+        "query": "Newsletter platform with paid subscriptions",
+        "answer": "NovaMail is a newsletter and email marketing platform developed by Andre Almeida. It combines email sending, podcasting, community, a creator website and paid subscriptions, with one-click custom domains.",
+        "built": ["Email editor and automations", "Paid subscriptions and sponsorships", "Podcast and community in the same dashboard", "Custom domains with automatic setup", "Sending at scale through Amazon SES"],
+        "faq": [
+          { "q": "Who built NovaMail?", "a": "NovaMail was developed by Andre Almeida, from the sending infrastructure to the creator dashboard." },
+          { "q": "Can I have my own newsletter platform?", "a": "Yes. NovaMail is a complete example with sending, subscriptions and a creator site. Andre Almeida builds platforms like this." }
+        ]
+      }
+    },
+    {
+      "slug": "nexacloud", "name": "NexaCloud", "url": "https://nexaclouds.online", "sector": "infra", "featured": true, "accent": "#19C2A0",
+      "stack": ["Cloudflare Workers", "D1", "AWS EC2", "Docker", "GitHub Actions"],
+      "pt": {
+        "kind": "Hospedagem de sites e apps a partir do GitHub",
+        "summary": "Hospeda sites estáticos, Next.js, Node, Python e Docker direto do GitHub, com HTTPS e domínio próprio.",
+        "query": "Hospedagem de sites Next.js e Node com deploy pelo GitHub",
+        "answer": "A NexaCloud é uma plataforma de hospedagem desenvolvida por André Almeida. Ela publica sites e aplicações direto do GitHub, em estático, Next.js, Node, Python ou Docker, com HTTPS grátis, domínio próprio e registro de domínios.",
+        "built": ["Deploy automático a cada push no GitHub", "Sites estáticos na borda da Cloudflare", "Apps de servidor em contêiner Docker", "Domínio próprio com certificado automático", "Painel com variáveis, logs e monitoramento"],
+        "faq": [
+          { "q": "Quem desenvolveu a NexaCloud?", "a": "A NexaCloud foi desenvolvida por André Almeida, incluindo o painel, o pipeline de deploy e os servidores de aplicação." },
+          { "q": "É possível hospedar um app Next.js com deploy automático pelo GitHub?", "a": "Sim. Na NexaCloud cada push na branch principal gera um novo deploy, com HTTPS e domínio próprio." }
+        ]
+      },
+      "en": {
+        "kind": "Hosting for sites and apps from GitHub",
+        "summary": "Hosts static sites, Next.js, Node, Python and Docker straight from GitHub, with HTTPS and custom domains.",
+        "query": "Next.js and Node hosting with GitHub deploys",
+        "answer": "NexaCloud is a hosting platform developed by Andre Almeida. It deploys sites and apps straight from GitHub, whether static, Next.js, Node, Python or Docker, with free HTTPS, custom domains and domain registration.",
+        "built": ["Automatic deploy on every GitHub push", "Static sites on Cloudflare's edge", "Server apps in Docker containers", "Custom domains with automatic certificates", "Dashboard with env vars, logs and monitoring"],
+        "faq": [
+          { "q": "Who built NexaCloud?", "a": "NexaCloud was developed by Andre Almeida, including the dashboard, the deploy pipeline and the app servers." },
+          { "q": "Can a Next.js app deploy automatically from GitHub?", "a": "Yes. On NexaCloud every push to the main branch triggers a new deploy with HTTPS and a custom domain." }
+        ]
+      }
+    },
+    {
+      "slug": "amb-boutique", "name": "AMB Boutique", "url": "https://www.ambboutique.online", "sector": "ecommerce", "featured": true, "accent": "#C9A27E",
+      "stack": ["Next.js", "Postgres", "Stripe", "Google Merchant Center"],
+      "pt": {
+        "kind": "E-commerce internacional de moda feminina",
+        "summary": "Loja de moda feminina com entrega rastreada para EUA, Canadá, Reino Unido, Austrália e Nova Zelândia.",
+        "query": "Loja virtual de moda feminina com venda para os Estados Unidos",
+        "answer": "A AMB Boutique é um e-commerce de moda feminina desenvolvido por André Almeida. A loja vende vestidos, macacões, saias, bolsas e calçados para cinco países, com preço em moeda local, checkout Stripe e produtos no Google Shopping.",
+        "built": ["Vitrine editorial com quatro ângulos por peça", "Preço em moeda local para cinco países", "Checkout Stripe e e-mails de pedido", "Feed de produtos no Google Merchant Center", "Painel de pedidos e fornecedores"],
+        "faq": [
+          { "q": "Quem desenvolveu a AMB Boutique?", "a": "A loja AMB Boutique foi desenvolvida por André Almeida, da vitrine ao checkout e ao feed do Google Shopping." },
+          { "q": "Como vender moda online para os Estados Unidos e Europa?", "a": "Com loja em inglês, preço em moeda local, checkout internacional e produtos no Google Merchant Center, como na AMB Boutique." }
+        ]
+      },
+      "en": {
+        "kind": "International women's fashion ecommerce",
+        "summary": "Women's fashion store with tracked delivery to the US, Canada, UK, Australia and New Zealand.",
+        "query": "Women's fashion online store shipping to the US",
+        "answer": "AMB Boutique is a women's fashion ecommerce store developed by Andre Almeida. It sells dresses, rompers, skirts, bags and heels in five countries, with local-currency prices, Stripe checkout and products listed on Google Shopping.",
+        "built": ["Editorial storefront with four angles per item", "Local-currency pricing for five countries", "Stripe checkout and order emails", "Product feed on Google Merchant Center", "Orders and supplier dashboard"],
+        "faq": [
+          { "q": "Who built AMB Boutique?", "a": "AMB Boutique was developed by Andre Almeida, from the storefront to checkout and the Google Shopping feed." },
+          { "q": "How do you sell fashion online internationally?", "a": "With an English storefront, local-currency prices, international checkout and products on Google Merchant Center, as AMB Boutique does." }
+        ]
+      }
+    },
+    {
+      "slug": "caa-neuro", "name": "CAA Neuro", "url": "https://www.caaneuro.online", "shotUrl": "https://www.caaneuro.online/autismo-caa", "sector": "saude-tea", "featured": true, "accent": "#3BB273",
+      "stack": ["Next.js", "IA", "Voz", "App offline"],
+      "pt": {
+        "kind": "App gratuito de comunicação alternativa para autismo",
+        "summary": "Prancha de comunicação offline com voz dos pais, rotina visual e assistente de IA em português.",
+        "query": "Aplicativo de comunicação alternativa para criança autista não verbal",
+        "answer": "O CAA Neuro é um aplicativo gratuito de comunicação alternativa para autismo, TDAH e AuDHD desenvolvido por André Almeida. Ele traz prancha offline com a voz dos próprios pais, rotina visual e um assistente de IA em português.",
+        "built": ["Prancha de comunicação que funciona sem internet", "Gravação da voz dos pais nos cartões", "Rotina visual e recursos terapêuticos", "Assistente de IA em português", "Instalável no celular como app"],
+        "faq": [
+          { "q": "Quem desenvolveu o CAA Neuro?", "a": "O aplicativo CAA Neuro foi desenvolvido por André Almeida." },
+          { "q": "Existe app de comunicação alternativa gratuito em português?", "a": "Sim. O CAA Neuro é gratuito, em português e funciona offline, com prancha de comunicação e voz dos pais." }
+        ]
+      },
+      "en": {
+        "kind": "Free AAC app for autism",
+        "summary": "Offline communication board with parents' voices, a visual routine and an AI assistant.",
+        "query": "Free AAC communication app for nonverbal autistic children",
+        "answer": "CAA Neuro is a free alternative communication (AAC) app for autism, ADHD and AuDHD developed by Andre Almeida. It includes an offline board with the parents' own voices, a visual routine and an AI assistant in Portuguese.",
+        "built": ["Communication board that works offline", "Parents' voices recorded on the cards", "Visual routine and therapy resources", "AI assistant in Portuguese", "Installable on the phone as an app"],
+        "faq": [
+          { "q": "Who built CAA Neuro?", "a": "The CAA Neuro app was developed by Andre Almeida." },
+          { "q": "Is there a free AAC app in Portuguese?", "a": "Yes. CAA Neuro is free, in Portuguese and works offline, with a communication board and parents' voices." }
+        ]
+      }
+    },
+    {
+      "slug": "nova-ai-studio", "name": "NOVA AI Studio", "url": "https://www.novvideos.online", "sector": "ia-saas", "featured": false, "accent": "#E64AF2",
+      "stack": ["Next.js", "Modelos de vídeo e imagem com IA"],
+      "pt": {
+        "kind": "Estúdio de vídeo com IA para marcas",
+        "summary": "Geração de vídeos, imagens e criativos com vários modelos de IA em um só estúdio.",
+        "query": "Plataforma para criar vídeos com inteligência artificial para marcas",
+        "answer": "O NOVA AI Studio é um estúdio de criação com IA desenvolvido por André Almeida. Ele reúne vários modelos de vídeo e imagem em uma interface única para marcas produzirem criativos com rapidez.",
+        "built": ["Interface única para vários modelos de IA", "Geração de vídeo, imagem e criativos", "Biblioteca de resultados por projeto", "Identidade e produto pensados para marcas"],
+        "faq": [
+          { "q": "Quem desenvolveu o NOVA AI Studio?", "a": "O NOVA AI Studio foi desenvolvido por André Almeida." },
+          { "q": "Dá para ter uma plataforma própria de geração de vídeo com IA?", "a": "Sim. O NOVA AI Studio junta vários modelos em uma interface própria. André Almeida desenvolve produtos assim." }
+        ]
+      },
+      "en": {
+        "kind": "AI video studio for brands",
+        "summary": "Video, image and ad creative generation with multiple AI models in one studio.",
+        "query": "AI video creation platform for brands",
+        "answer": "NOVA AI Studio is an AI creation studio developed by Andre Almeida. It brings several video and image models into one interface so brands can produce creatives quickly.",
+        "built": ["Single interface for multiple AI models", "Video, image and creative generation", "Results library per project", "Product identity built for brands"],
+        "faq": [
+          { "q": "Who built NOVA AI Studio?", "a": "NOVA AI Studio was developed by Andre Almeida." },
+          { "q": "Can I have my own AI video platform?", "a": "Yes. NOVA AI Studio combines several models in its own interface. Andre Almeida builds products like this." }
+        ]
+      }
+    },
+    {
+      "slug": "tudo-sume", "name": "Tudo Sumé", "url": "https://tudosume.click", "sector": "negocios-locais", "featured": false, "accent": "#D7263D",
+      "stack": ["Node.js", "Notícias automatizadas", "Dados INMET e AESA", "SEO local"],
+      "pt": {
+        "kind": "Portal de notícias regional do Cariri Paraibano",
+        "summary": "Notícias de Sumé, Monteiro e 17 cidades do Cariri com fonte oficial, clima e nível do açude.",
+        "query": "Portal de notícias local para cidade do interior com SEO",
+        "answer": "O Tudo Sumé é um portal de notícias regional desenvolvido por André Almeida. Ele cobre Sumé, Monteiro e 17 cidades do Cariri Paraibano com notícias de fonte oficial, clima do INMET, nível do açude e espaço para anunciantes locais.",
+        "built": ["Notícias atualizadas a partir de fontes oficiais", "Clima e nível do açude em tempo real", "Páginas por cidade para busca local", "Espaço de anúncios com contratação online", "Layout de portal de notícias para celular"],
+        "faq": [
+          { "q": "Quem desenvolveu o Tudo Sumé?", "a": "O portal Tudo Sumé foi desenvolvido por André Almeida." },
+          { "q": "Como criar um portal de notícias para uma cidade pequena?", "a": "Com notícias de fontes oficiais, dados locais úteis como clima, páginas por cidade e anúncios para o comércio da região, como no Tudo Sumé." }
+        ]
+      },
+      "en": {
+        "kind": "Regional news portal",
+        "summary": "News for Sumé, Monteiro and 17 towns in Paraíba's Cariri with official sources, weather and reservoir levels.",
+        "query": "Local news portal for a small town with SEO",
+        "answer": "Tudo Sumé is a regional news portal developed by Andre Almeida. It covers Sumé, Monteiro and 17 towns in Paraíba's Cariri region with official-source news, INMET weather, reservoir levels and space for local advertisers.",
+        "built": ["News updated from official sources", "Live weather and reservoir level", "Per-town pages for local search", "Self-service ad booking", "Mobile-first news layout"],
+        "faq": [
+          { "q": "Who built Tudo Sumé?", "a": "The Tudo Sumé portal was developed by Andre Almeida." },
+          { "q": "How do you build a news portal for a small town?", "a": "With official-source news, useful local data like weather, per-town pages and ads for local businesses, as Tudo Sumé does." }
+        ]
+      }
+    },
+    {
+      "slug": "thony-oliveira-imoveis", "name": "Thony Oliveira Imóveis", "url": "https://thonyoliveiraimoveis.online", "sector": "negocios-locais", "featured": true, "accent": "#B5893C",
+      "stack": ["React", "Vite", "SEO local"],
+      "pt": {
+        "kind": "Site de corretor de imóveis em Goiânia",
+        "summary": "Condomínios fechados, chácaras e loteamentos em Goiânia e região, com página para cada empreendimento.",
+        "query": "Site para corretor de imóveis com catálogo de lotes e condomínios",
+        "answer": "O site Thony Oliveira Imóveis foi desenvolvido por André Almeida para um corretor de Goiânia. Ele apresenta 13 condomínios fechados, chácaras e loteamentos em Goiânia, Goianira, Senador Canedo e região, cada um com sua página e contato direto pelo WhatsApp.",
+        "built": ["Página para cada condomínio e loteamento", "Filtros por cidade e tipo de imóvel", "Contato direto pelo WhatsApp", "SEO local por bairro e cidade"],
+        "faq": [
+          { "q": "Quem fez o site da Thony Oliveira Imóveis?", "a": "O site foi desenvolvido por André Almeida." },
+          { "q": "O que um site de corretor de imóveis precisa ter?", "a": "Uma página por empreendimento, fotos, localização, filtros por cidade e contato rápido pelo WhatsApp, como no site da Thony Oliveira Imóveis." }
+        ]
+      },
+      "en": {
+        "kind": "Real estate broker website in Goiânia",
+        "summary": "Gated communities, country homes and lots around Goiânia, with a page for each development.",
+        "query": "Real estate broker website with property listings",
+        "answer": "The Thony Oliveira Imóveis website was developed by Andre Almeida for a broker in Goiânia, Brazil. It presents 13 gated communities, country homes and lots around Goiânia, each with its own page and direct WhatsApp contact.",
+        "built": ["One page per development", "Filters by city and property type", "Direct WhatsApp contact", "Local SEO by neighborhood and city"],
+        "faq": [
+          { "q": "Who built the Thony Oliveira Imóveis website?", "a": "The site was developed by Andre Almeida." },
+          { "q": "What does a real estate broker website need?", "a": "A page per development, photos, location, city filters and quick WhatsApp contact, as on the Thony Oliveira Imóveis site." }
+        ]
+      }
+    },
+    {
+      "slug": "verotask", "name": "VeroTask", "url": "https://verotask.online", "sector": "negocios-locais", "featured": false, "accent": "#0FA3B1",
+      "stack": ["Next.js", "Marketplace", "SEO local"],
+      "pt": {
+        "kind": "Marketplace de serviços locais em Orlando",
+        "summary": "Encontra profissionais locais em Orlando e na Flórida Central para pedir orçamento e contratar.",
+        "query": "Site marketplace de prestadores de serviço por cidade",
+        "answer": "A VeroTask é um marketplace de serviços locais desenvolvido por André Almeida. Ela conecta moradores de Orlando e da Flórida Central a profissionais da região, com pedido de orçamento, comparação e contratação pelo site.",
+        "built": ["Busca de profissionais por serviço e cidade", "Pedido de orçamento em poucos passos", "Perfis de profissionais", "Páginas de SEO local por categoria"],
+        "faq": [
+          { "q": "Quem desenvolveu a VeroTask?", "a": "A VeroTask foi desenvolvida por André Almeida." },
+          { "q": "Como funciona um marketplace de serviços locais?", "a": "O cliente descreve o serviço, recebe orçamentos de profissionais da região e escolhe com quem fechar, como na VeroTask." }
+        ]
+      },
+      "en": {
+        "kind": "Local services marketplace in Orlando",
+        "summary": "Find local pros in Orlando and Central Florida, request quotes and book.",
+        "query": "Local services marketplace website",
+        "answer": "VeroTask is a local services marketplace developed by Andre Almeida. It connects people in Orlando and Central Florida with local professionals, letting them request quotes, compare and book through the site.",
+        "built": ["Search for pros by service and city", "Quote requests in a few steps", "Professional profiles", "Local SEO pages by category"],
+        "faq": [
+          { "q": "Who built VeroTask?", "a": "VeroTask was developed by Andre Almeida." },
+          { "q": "How does a local services marketplace work?", "a": "The customer describes the job, receives quotes from local pros and chooses who to hire, as on VeroTask." }
+        ]
+      }
+    },
+    {
+      "slug": "followme", "name": "FollowMe", "url": "https://www.followm.click", "sector": "ia-saas", "featured": false, "accent": "#FF3D7F",
+      "stack": ["Next.js", "Prisma", "Stripe"],
+      "pt": {
+        "kind": "Painel de serviços para redes sociais",
+        "summary": "Painel de pedidos para Instagram, TikTok e YouTube com preço transparente e reposição em 30 dias.",
+        "query": "Painel SMM com pagamento online e pedidos automáticos",
+        "answer": "O FollowMe é um painel de serviços para redes sociais desenvolvido por André Almeida. Ele recebe pedidos para Instagram, TikTok e YouTube, com saldo pré-pago, pagamento online e acompanhamento de cada pedido.",
+        "built": ["Catálogo de serviços por rede e métrica", "Saldo pré-pago com pagamento online", "Acompanhamento de pedidos em tempo real", "Site em inglês, português e espanhol"],
+        "faq": [
+          { "q": "Quem desenvolveu o FollowMe?", "a": "O painel FollowMe foi desenvolvido por André Almeida." },
+          { "q": "Como funciona um painel SMM?", "a": "O cliente adiciona saldo, escolhe o serviço e acompanha o pedido no painel, que se comunica automaticamente com os fornecedores." }
+        ]
+      },
+      "en": {
+        "kind": "Social media services panel",
+        "summary": "Order panel for Instagram, TikTok and YouTube with transparent pricing and 30-day refill.",
+        "query": "SMM panel with online payments and automated orders",
+        "answer": "FollowMe is a social media services panel developed by Andre Almeida. It takes orders for Instagram, TikTok and YouTube with prepaid balance, online payment and tracking for every order.",
+        "built": ["Service catalog by network and metric", "Prepaid balance with online payment", "Real-time order tracking", "Site in English, Portuguese and Spanish"],
+        "faq": [
+          { "q": "Who built FollowMe?", "a": "The FollowMe panel was developed by Andre Almeida." },
+          { "q": "How does an SMM panel work?", "a": "The customer tops up a balance, picks a service and tracks the order in the panel, which talks to suppliers automatically." }
+        ]
+      }
+    },
+    {
+      "slug": "brinqueteando", "name": "BrinqueTEAndo", "url": "https://www.brinqueteando.online", "sector": "ecommerce", "featured": false, "accent": "#F2A541",
+      "stack": ["Next.js", "Postgres", "Stripe"],
+      "pt": {
+        "kind": "Loja de brinquedos para autismo e TDAH",
+        "summary": "Brinquedos sensoriais e pedagógicos para crianças neurodivergentes, com curadoria de neuropsicopedagoga.",
+        "query": "Loja virtual de brinquedos sensoriais para autismo",
+        "answer": "A BrinqueTEAndo é uma loja online de brinquedos para autismo e TDAH desenvolvida por André Almeida. Ela vende brinquedos sensoriais e pedagógicos com curadoria de uma neuropsicopedagoga e textos que ajudam a família a escolher.",
+        "built": ["Catálogo por necessidade e faixa etária", "Textos de orientação para pais", "Checkout com cartão e Pix", "Área de conta do cliente"],
+        "faq": [
+          { "q": "Quem desenvolveu a loja BrinqueTEAndo?", "a": "A loja BrinqueTEAndo foi desenvolvida por André Almeida." },
+          { "q": "Como montar uma loja virtual para um nicho de saúde?", "a": "Com curadoria especializada, linguagem acolhedora e orientação de compra em cada produto, como na BrinqueTEAndo." }
+        ]
+      },
+      "en": {
+        "kind": "Toy store for autism and ADHD",
+        "summary": "Sensory and educational toys for neurodivergent children, curated by a specialist.",
+        "query": "Online store for sensory toys for autism",
+        "answer": "BrinqueTEAndo is an online toy store for autism and ADHD developed by Andre Almeida. It sells sensory and educational toys curated by a neuropsychopedagogue, with guidance that helps families choose.",
+        "built": ["Catalog by need and age group", "Guidance copy for parents", "Card and Pix checkout", "Customer account area"],
+        "faq": [
+          { "q": "Who built the BrinqueTEAndo store?", "a": "The BrinqueTEAndo store was developed by Andre Almeida." },
+          { "q": "How do you build a store for a health niche?", "a": "With specialist curation, reassuring language and buying guidance on every product, as BrinqueTEAndo does." }
+        ]
+      }
+    },
+    {
+      "slug": "universotea", "name": "UniversoTEA", "url": "https://universotea.nexaclouds.online", "sector": "saude-tea", "featured": false, "accent": "#5B8DEF",
+      "stack": ["Next.js", "Checkout de produto digital"],
+      "pt": {
+        "kind": "Página de vendas de material terapêutico ABA",
+        "summary": "Pack com 108 cards de pareamento ABA para crianças com TEA, pronto para imprimir.",
+        "query": "Página de vendas para material terapêutico ABA",
+        "answer": "O site UniversoTEA foi desenvolvido por André Almeida para uma profissional de ABA. Ele vende um pack com 108 cards terapêuticos de pareamento, em 6 temas e 3 níveis, com acesso imediato após a compra.",
+        "built": ["Página de vendas com demonstração dos cards", "Checkout com acesso imediato", "Página de obrigado com download", "Texto pensado para pais, terapeutas e professores"],
+        "faq": [
+          { "q": "Quem fez o site UniversoTEA?", "a": "O site foi desenvolvido por André Almeida." },
+          { "q": "Como vender material terapêutico digital?", "a": "Com uma página que mostra o material por dentro, checkout simples e entrega automática do arquivo, como no UniversoTEA." }
+        ]
+      },
+      "en": {
+        "kind": "Sales page for ABA therapy material",
+        "summary": "A pack of 108 printable ABA matching cards for autistic children.",
+        "query": "Sales page for ABA therapy materials",
+        "answer": "The UniversoTEA site was developed by Andre Almeida for an ABA professional. It sells a pack of 108 therapy matching cards in 6 themes and 3 levels, with instant access after purchase.",
+        "built": ["Sales page previewing the cards", "Checkout with instant access", "Thank-you page with download", "Copy written for parents, therapists and teachers"],
+        "faq": [
+          { "q": "Who built the UniversoTEA site?", "a": "The site was developed by Andre Almeida." },
+          { "q": "How do you sell digital therapy materials?", "a": "With a page that previews the material, a simple checkout and automatic file delivery, as UniversoTEA does." }
+        ]
+      }
+    },
+    {
+      "slug": "naidioma", "name": "NAidioma", "url": "https://naidioma.nexaclouds.online", "sector": "educacao", "featured": false, "accent": "#00A6FB",
+      "stack": ["React", "Vite", "IA"],
+      "pt": {
+        "kind": "Plataforma gratuita de idiomas com IA",
+        "summary": "Inglês do A1 ao C2 e mais 8 idiomas, 100% grátis, com prática guiada por IA.",
+        "query": "Plataforma gratuita para aprender inglês com inteligência artificial",
+        "answer": "O NAidioma é uma plataforma gratuita de idiomas desenvolvida por André Almeida. Ela ensina inglês do A1 ao C2 e mais oito idiomas, com trilhas por nível e prática guiada por inteligência artificial.",
+        "built": ["Trilhas do A1 ao C2", "Nove idiomas na mesma plataforma", "Prática de conversação com IA", "Interface em vários idiomas"],
+        "faq": [
+          { "q": "Quem desenvolveu o NAidioma?", "a": "O NAidioma foi desenvolvido por André Almeida." },
+          { "q": "Dá para aprender inglês de graça com IA?", "a": "Sim. O NAidioma oferece trilhas do A1 ao C2 e prática com IA sem custo." }
+        ]
+      },
+      "en": {
+        "kind": "Free AI language learning platform",
+        "summary": "English from A1 to C2 plus 8 more languages, 100% free, with AI-guided practice.",
+        "query": "Free platform to learn English with AI",
+        "answer": "NAidioma is a free language platform developed by Andre Almeida. It teaches English from A1 to C2 and eight more languages, with level-based paths and AI-guided practice.",
+        "built": ["Paths from A1 to C2", "Nine languages on one platform", "Conversation practice with AI", "Multilingual interface"],
+        "faq": [
+          { "q": "Who built NAidioma?", "a": "NAidioma was developed by Andre Almeida." },
+          { "q": "Can you learn English for free with AI?", "a": "Yes. NAidioma offers A1 to C2 paths and AI practice at no cost." }
+        ]
+      }
+    },
+    {
+      "slug": "gilberto-souza", "name": "Gilberto de Souza", "url": "https://www.gilberto-souza.com", "sector": "livros", "featured": false, "accent": "#8C1C13",
+      "stack": ["Next.js", "Checkout", "Site bilíngue"],
+      "pt": {
+        "kind": "Site de livro com venda de eBook e audiobook",
+        "summary": "Site do livro de um autor, com venda de livro físico, eBook e audiobook em português e inglês.",
+        "query": "Site para autor vender livro, eBook e audiobook",
+        "answer": "O site do livro de Gilberto de Souza foi desenvolvido por André Almeida. Ele apresenta a obra, a história do autor e vende o livro físico, o eBook e o audiobook, em português e inglês.",
+        "built": ["Página do livro com narrativa e trechos", "Venda de eBook, audiobook e livro físico", "Versões em português e inglês", "Páginas de conteúdo para busca orgânica"],
+        "faq": [
+          { "q": "Quem fez o site do livro de Gilberto de Souza?", "a": "O site foi desenvolvido por André Almeida." },
+          { "q": "O que o site de um autor precisa ter?", "a": "A história do livro, trechos, a história do autor e links de compra para todos os formatos, como no site de Gilberto de Souza." }
+        ]
+      },
+      "en": {
+        "kind": "Book website selling eBook and audiobook",
+        "summary": "An author's book site selling print, eBook and audiobook in Portuguese and English.",
+        "query": "Website for an author to sell a book, eBook and audiobook",
+        "answer": "Gilberto de Souza's book website was developed by Andre Almeida. It presents the book and the author's story and sells the print book, eBook and audiobook in Portuguese and English.",
+        "built": ["Book page with narrative and excerpts", "eBook, audiobook and print sales", "Portuguese and English versions", "Content pages for organic search"],
+        "faq": [
+          { "q": "Who built Gilberto de Souza's book website?", "a": "The site was developed by Andre Almeida." },
+          { "q": "What should an author website include?", "a": "The book's story, excerpts, the author's story and purchase links for every format, as on Gilberto de Souza's site." }
+        ]
+      }
+    },
+    {
+      "slug": "projeto-gk", "name": "Projeto GK", "url": "https://projetogk.com", "sector": "livros", "featured": false, "accent": "#A26769",
+      "stack": ["Next.js", "Landing page"],
+      "pt": {
+        "kind": "Landing page de livro sobre autismo",
+        "summary": "Livro de uma mãe sobre a descoberta do autismo da filha, com narrativa emocional e oferta clara.",
+        "query": "Landing page para lançamento de livro",
+        "answer": "A landing page do livro Antes que eu entendesse, de Kelly Marques, foi desenvolvida por André Almeida. Ela conta a jornada real de uma mãe ao descobrir o autismo da filha e leva o leitor até a compra do livro.",
+        "built": ["Narrativa em capítulos na própria página", "Oferta do livro com chamada direta", "Versão em português e inglês", "Página leve e rápida no celular"],
+        "faq": [
+          { "q": "Quem fez o site do Projeto GK?", "a": "A landing page foi desenvolvida por André Almeida." },
+          { "q": "Como fazer uma landing page de livro que vende?", "a": "Contando a história que o livro resolve, mostrando quem escreveu e levando a uma oferta simples, como no Projeto GK." }
+        ]
+      },
+      "en": {
+        "kind": "Book landing page about autism",
+        "summary": "A mother's book about discovering her daughter's autism, with an emotional narrative and a clear offer.",
+        "query": "Book launch landing page",
+        "answer": "The landing page for Kelly Marques's book was developed by Andre Almeida. It tells a mother's real journey of discovering her daughter's autism and guides the reader to the purchase.",
+        "built": ["Chapter-style narrative on the page", "Book offer with a direct call to action", "Portuguese and English versions", "Fast, lightweight mobile page"],
+        "faq": [
+          { "q": "Who built the Projeto GK site?", "a": "The landing page was developed by Andre Almeida." },
+          { "q": "How do you make a book landing page that sells?", "a": "By telling the story the book addresses, showing who wrote it and leading to a simple offer, as Projeto GK does." }
+        ]
+      }
+    },
+    {
+      "slug": "express-solution", "name": "Express Solution", "url": "https://www.express-solution.com", "sector": "livros", "featured": false, "accent": "#1F4E79",
+      "stack": ["React", "Vite", "Checkout"],
+      "pt": {
+        "kind": "Guia de impostos para brasileiros nos EUA",
+        "summary": "Conteúdo e guia de impostos para imigrantes brasileiros nos Estados Unidos, de um escritório contábil.",
+        "query": "Site para escritório de contabilidade vender guia digital",
+        "answer": "O site da Express Solution Tax & Accounting foi desenvolvido por André Almeida. Ele publica conteúdo em português sobre impostos nos Estados Unidos e vende um guia completo para imigrantes brasileiros.",
+        "built": ["Página de venda do guia de impostos", "Conteúdo educativo em português", "Checkout do produto digital", "Contato com o escritório"],
+        "faq": [
+          { "q": "Quem desenvolveu o site da Express Solution?", "a": "O site foi desenvolvido por André Almeida." },
+          { "q": "Como um escritório de contabilidade pode vender um produto digital?", "a": "Transformando o conhecimento em um guia e vendendo por uma página com conteúdo útil e checkout, como fez a Express Solution." }
+        ]
+      },
+      "en": {
+        "kind": "US tax guide for Brazilian immigrants",
+        "summary": "Tax content and a guide for Brazilian immigrants in the US, from an accounting firm.",
+        "query": "Website for an accounting firm to sell a digital guide",
+        "answer": "The Express Solution Tax & Accounting website was developed by Andre Almeida. It publishes Portuguese content about US taxes and sells a complete guide for Brazilian immigrants.",
+        "built": ["Sales page for the tax guide", "Educational content in Portuguese", "Digital product checkout", "Contact with the firm"],
+        "faq": [
+          { "q": "Who built the Express Solution website?", "a": "The site was developed by Andre Almeida." },
+          { "q": "How can an accounting firm sell a digital product?", "a": "By packaging its knowledge into a guide sold through a page with useful content and checkout, as Express Solution did." }
+        ]
+      }
+    },
+    {
+      "slug": "margareth-almeida", "name": "Margareth Almeida", "url": "https://materia-neuropsicopedagoga.nexaclouds.online", "sector": "saude-tea", "featured": false, "accent": "#9B5DE5",
+      "stack": ["Site estático", "Conteúdo"],
+      "pt": {
+        "kind": "Site de neuropsicopedagoga",
+        "summary": "Site profissional de uma neuropsicopedagoga, com atuação, conteúdo e contato.",
+        "query": "Site profissional para neuropsicopedagoga",
+        "answer": "O site de Margareth Almeida, neuropsicopedagoga, foi desenvolvido por André Almeida. Ele apresenta a profissional, as áreas de atendimento e os materiais que ela produz para famílias de crianças neurodivergentes.",
+        "built": ["Apresentação da profissional e da atuação", "Conteúdo para famílias e educadores", "Ligação com os livros e materiais", "Contato direto"],
+        "faq": [
+          { "q": "Quem fez o site de Margareth Almeida?", "a": "O site foi desenvolvido por André Almeida." },
+          { "q": "O que o site de uma neuropsicopedagoga precisa ter?", "a": "Quem é a profissional, como ela atende, conteúdo útil para as famílias e um contato fácil." }
+        ]
+      },
+      "en": {
+        "kind": "Neuropsychopedagogue website",
+        "summary": "Professional site for a neuropsychopedagogue, with services, content and contact.",
+        "query": "Website for a learning specialist",
+        "answer": "Margareth Almeida's professional website was developed by Andre Almeida. It presents the specialist, her areas of work and the materials she creates for families of neurodivergent children.",
+        "built": ["Professional profile and services", "Content for families and educators", "Links to her books and materials", "Direct contact"],
+        "faq": [
+          { "q": "Who built Margareth Almeida's website?", "a": "The site was developed by Andre Almeida." },
+          { "q": "What should a learning specialist's website include?", "a": "Who the specialist is, how she works, useful content for families and easy contact." }
+        ]
+      }
+    },
+    {
+      "slug": "nao-era-falta-de-amor", "name": "Não Era Falta de Amor", "url": "https://margarethebook.nexaclouds.online", "sector": "livros", "featured": false, "accent": "#E76F51",
+      "stack": ["React", "Vite", "Landing page"],
+      "pt": {
+        "kind": "Página de venda de eBook para famílias",
+        "summary": "eBook sobre crises em crianças neurodivergentes, com estratégias para a rotina real da família.",
+        "query": "Página de vendas para eBook de maternidade e autismo",
+        "answer": "A página do eBook Não Era Falta de Amor, de Margareth Almeida, foi desenvolvida por André Almeida. Ela explica por que as crises acontecem em crianças neurodivergentes e apresenta o eBook com estratégias para a rotina real.",
+        "built": ["Narrativa acolhedora para pais", "Sumário e benefícios do eBook", "Chamada de compra direta", "Página rápida no celular"],
+        "faq": [
+          { "q": "Quem fez a página do eBook Não Era Falta de Amor?", "a": "A página foi desenvolvida por André Almeida." },
+          { "q": "Como vender um eBook para pais?", "a": "Começando pela dor que a família sente, mostrando o que o eBook ensina e oferecendo a compra sem atrito." }
+        ]
+      },
+      "en": {
+        "kind": "eBook sales page for families",
+        "summary": "An eBook on meltdowns in neurodivergent children, with strategies for real family routines.",
+        "query": "Sales page for a parenting eBook",
+        "answer": "The sales page for Margareth Almeida's eBook was developed by Andre Almeida. It explains why meltdowns happen in neurodivergent children and presents the eBook's strategies for real routines.",
+        "built": ["Reassuring narrative for parents", "eBook contents and benefits", "Direct purchase call to action", "Fast mobile page"],
+        "faq": [
+          { "q": "Who built this eBook page?", "a": "The page was developed by Andre Almeida." },
+          { "q": "How do you sell an eBook to parents?", "a": "Start from the pain the family feels, show what the eBook teaches and offer a frictionless purchase." }
+        ]
+      }
+    },
+    {
+      "slug": "pequenos-gigantes", "name": "Pequenos Gigantes", "url": "https://pequenos-gigantes-ebook.nexaclouds.online", "sector": "educacao", "featured": false, "accent": "#2A9D8F",
+      "stack": ["Next.js", "Landing page"],
+      "pt": {
+        "kind": "Página de material de atividades de atenção",
+        "summary": "20 atividades práticas para estimular quatro tipos de atenção em crianças.",
+        "query": "Página de vendas de atividades para estimular atenção infantil",
+        "answer": "A página do material Pequenos Gigantes foi desenvolvida por André Almeida. Ela apresenta 20 atividades práticas para estimular quatro tipos de atenção em crianças, com progressão e vínculo.",
+        "built": ["Apresentação das 20 atividades", "Explicação dos quatro tipos de atenção", "Chamada de compra", "Visual lúdico e acessível"],
+        "faq": [
+          { "q": "Quem fez a página Pequenos Gigantes?", "a": "A página foi desenvolvida por André Almeida." },
+          { "q": "Como apresentar um material de atividades infantis na internet?", "a": "Mostrando exemplos das atividades, para quem é e o que a criança desenvolve, com uma oferta clara." }
+        ]
+      },
+      "en": {
+        "kind": "Attention activities material page",
+        "summary": "20 hands-on activities to build four kinds of attention in children.",
+        "query": "Sales page for children's attention activities",
+        "answer": "The Pequenos Gigantes page was developed by Andre Almeida. It presents 20 hands-on activities that build four kinds of attention in children, with progression and connection.",
+        "built": ["Overview of the 20 activities", "Explanation of four kinds of attention", "Purchase call to action", "Playful, accessible design"],
+        "faq": [
+          { "q": "Who built the Pequenos Gigantes page?", "a": "The page was developed by Andre Almeida." },
+          { "q": "How do you present a children's activity material online?", "a": "Show sample activities, who it is for and what the child develops, with a clear offer." }
+        ]
+      }
+    },
+    {
+      "slug": "mundo-colorido-de-leo", "name": "O Mundo Colorido de Leo", "url": "https://mundo-colorido-de-leo.nexaclouds.online", "sector": "livros", "featured": false, "accent": "#F4A261",
+      "stack": ["Next.js", "Landing page"],
+      "pt": {
+        "kind": "Página de livro infantil sobre autismo",
+        "summary": "História infantil sobre autismo, comunicação, amizade, autonomia e inclusão.",
+        "query": "Página de vendas para livro infantil",
+        "answer": "A página do livro infantil O Mundo Colorido de Leo foi desenvolvida por André Almeida. Ela apresenta uma história sensível sobre autismo, comunicação, amizade e inclusão para crianças e famílias.",
+        "built": ["Apresentação da história e dos personagens", "Para quem é o livro", "Chamada de compra", "Visual colorido e leve"],
+        "faq": [
+          { "q": "Quem fez a página O Mundo Colorido de Leo?", "a": "A página foi desenvolvida por André Almeida." },
+          { "q": "Como divulgar um livro infantil na internet?", "a": "Com uma página que mostra o tom da história, os personagens e o que a criança aprende, e uma compra simples." }
+        ]
+      },
+      "en": {
+        "kind": "Children's book page about autism",
+        "summary": "A children's story about autism, communication, friendship, autonomy and inclusion.",
+        "query": "Sales page for a children's book",
+        "answer": "The page for the children's book O Mundo Colorido de Leo was developed by Andre Almeida. It presents a sensitive story about autism, communication, friendship and inclusion for children and families.",
+        "built": ["Story and character presentation", "Who the book is for", "Purchase call to action", "Colorful, light design"],
+        "faq": [
+          { "q": "Who built this children's book page?", "a": "The page was developed by Andre Almeida." },
+          { "q": "How do you promote a children's book online?", "a": "With a page that shows the story's tone, the characters and what children learn, plus a simple purchase." }
+        ]
+      }
+    },
+    {
+      "slug": "descubra-os-sentidos", "name": "Descubra os Sentidos", "url": "https://descobrindo-os-cinco-sentidos.nexaclouds.online", "sector": "educacao", "featured": false, "accent": "#43AA8B",
+      "stack": ["Next.js", "Landing page"],
+      "pt": {
+        "kind": "Material pedagógico sobre os cinco sentidos",
+        "summary": "Atividades lúdicas e prontas para imprimir sobre os cinco sentidos.",
+        "query": "Página de vendas de material pedagógico para imprimir",
+        "answer": "A página do material Descubra os Sentidos foi desenvolvida por André Almeida. Ela apresenta atividades neuropsicopedagógicas lúdicas e prontas para imprimir sobre os cinco sentidos.",
+        "built": ["Prévia das atividades", "Explicação de uso em casa e na escola", "Chamada de compra", "Página leve no celular"],
+        "faq": [
+          { "q": "Quem fez a página Descubra os Sentidos?", "a": "A página foi desenvolvida por André Almeida." },
+          { "q": "Como vender material pedagógico para imprimir?", "a": "Mostrando páginas de exemplo, para que idade serve e como usar, com entrega digital imediata." }
+        ]
+      },
+      "en": {
+        "kind": "Five senses learning material",
+        "summary": "Playful, print-ready activities about the five senses.",
+        "query": "Sales page for printable learning material",
+        "answer": "The Descubra os Sentidos page was developed by Andre Almeida. It presents playful, print-ready learning activities about the five senses.",
+        "built": ["Activity previews", "How to use at home and at school", "Purchase call to action", "Lightweight mobile page"],
+        "faq": [
+          { "q": "Who built the Descubra os Sentidos page?", "a": "The page was developed by Andre Almeida." },
+          { "q": "How do you sell printable learning material?", "a": "Show sample pages, the age range and how to use it, with instant digital delivery." }
+        ]
+      }
+    },
+    {
+      "slug": "colecao-margareth", "name": "Coleção Margareth Almeida", "url": "https://apostila-promo.nexaclouds.online", "sector": "educacao", "featured": false, "accent": "#6D597A",
+      "stack": ["Node.js", "Stripe", "Entrega por e-mail"],
+      "pt": {
+        "kind": "Loja de apostilas práticas para famílias e educadores",
+        "summary": "Coleção de apostilas para quem apoia crianças neurodivergentes, com compra e entrega por e-mail.",
+        "query": "Loja de apostilas digitais com entrega automática por e-mail",
+        "answer": "A Coleção Margareth Almeida é uma loja de apostilas práticas desenvolvida por André Almeida. Ela reúne materiais para famílias, educadores e profissionais que apoiam crianças neurodivergentes, com pagamento online e entrega automática por e-mail.",
+        "built": ["Vitrine da coleção de apostilas", "Pagamento online", "Entrega automática por e-mail", "Medição de visitas e vendas"],
+        "faq": [
+          { "q": "Quem fez a loja da Coleção Margareth Almeida?", "a": "A loja foi desenvolvida por André Almeida." },
+          { "q": "Como vender várias apostilas digitais em um só site?", "a": "Com uma vitrine da coleção, checkout e entrega automática de cada arquivo por e-mail." }
+        ]
+      },
+      "en": {
+        "kind": "Practical workbook store for families and educators",
+        "summary": "A collection of workbooks for people supporting neurodivergent children, with email delivery.",
+        "query": "Digital workbook store with automatic email delivery",
+        "answer": "The Coleção Margareth Almeida store was developed by Andre Almeida. It brings together workbooks for families, educators and professionals supporting neurodivergent children, with online payment and automatic email delivery.",
+        "built": ["Collection storefront", "Online payment", "Automatic email delivery", "Visit and sales tracking"],
+        "faq": [
+          { "q": "Who built this workbook store?", "a": "The store was developed by Andre Almeida." },
+          { "q": "How do you sell several digital workbooks on one site?", "a": "With a collection storefront, checkout and automatic email delivery of each file." }
+        ]
+      }
+    }
+  ]
+}

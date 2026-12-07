@@ -44,3 +44,31 @@ Use the website contact page or the WhatsApp buttons shown on the website for pr
 
 ## Accuracy notes
 The site does not promise zero operating cost. Domain, hosting, email, payment processing and third-party services may have costs depending on the chosen architecture. The positioning is that ecommerce can be built without forcing the business to depend on a mandatory storefront-platform subscription simply for the store to exist.
+
+## Portfolio — projects built by Andre Almeida (all live)
+Full list: https://andre-almeida.online/en/portfolio · https://andre-almeida.online/pt-BR/portfolio
+
+- Atenza — WhatsApp customer service SaaS with AI. Live: https://atenza.online · Case: https://andre-almeida.online/en/portfolio/atenza
+- Trilha Aprova — Exam-prep study guide store with audiobooks. Live: https://www.concursotrilhaaprova.online · Case: https://andre-almeida.online/en/portfolio/trilha-aprova
+- FlowNexa — Instagram DM automation. Live: https://flownex.online · Case: https://andre-almeida.online/en/portfolio/flownexa
+- NovaMail — Newsletter and email marketing platform. Live: https://novaemail.online · Case: https://andre-almeida.online/en/portfolio/novamail
+- NexaCloud — Hosting for sites and apps from GitHub. Live: https://nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/nexacloud
+- AMB Boutique — International women's fashion ecommerce. Live: https://www.ambboutique.online · Case: https://andre-almeida.online/en/portfolio/amb-boutique
+- CAA Neuro — Free AAC app for autism. Live: https://www.caaneuro.online · Case: https://andre-almeida.online/en/portfolio/caa-neuro
+- NOVA AI Studio — AI video studio for brands. Live: https://www.novvideos.online · Case: https://andre-almeida.online/en/portfolio/nova-ai-studio
+- Tudo Sumé — Regional news portal. Live: https://tudosume.click · Case: https://andre-almeida.online/en/portfolio/tudo-sume
+- Thony Oliveira Imóveis — Real estate broker website in Goiânia. Live: https://thonyoliveiraimoveis.online · Case: https://andre-almeida.online/en/portfolio/thony-oliveira-imoveis
+- VeroTask — Local services marketplace in Orlando. Live: https://verotask.online · Case: https://andre-almeida.online/en/portfolio/verotask
+- FollowMe — Social media services panel. Live: https://www.followm.click · Case: https://andre-almeida.online/en/portfolio/followme
+- BrinqueTEAndo — Toy store for autism and ADHD. Live: https://www.brinqueteando.online · Case: https://andre-almeida.online/en/portfolio/brinqueteando
+- UniversoTEA — Sales page for ABA therapy material. Live: https://universotea.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/universotea
+- NAidioma — Free AI language learning platform. Live: https://naidioma.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/naidioma
+- Gilberto de Souza — Book website selling eBook and audiobook. Live: https://www.gilberto-souza.com · Case: https://andre-almeida.online/en/portfolio/gilberto-souza
+- Projeto GK — Book landing page about autism. Live: https://projetogk.com · Case: https://andre-almeida.online/en/portfolio/projeto-gk
+- Express Solution — US tax guide for Brazilian immigrants. Live: https://www.express-solution.com · Case: https://andre-almeida.online/en/portfolio/express-solution
+- Margareth Almeida — Neuropsychopedagogue website. Live: https://materia-neuropsicopedagoga.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/margareth-almeida
+- Não Era Falta de Amor — eBook sales page for families. Live: https://margarethebook.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/nao-era-falta-de-amor
+- Pequenos Gigantes — Attention activities material page. Live: https://pequenos-gigantes-ebook.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/pequenos-gigantes
+- O Mundo Colorido de Leo — Children's book page about autism. Live: https://mundo-colorido-de-leo.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/mundo-colorido-de-leo
+- Descubra os Sentidos — Five senses learning material. Live: https://descobrindo-os-cinco-sentidos.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/descubra-os-sentidos
+- Coleção Margareth Almeida — Practical workbook store for families and educators. Live: https://apostila-promo.nexaclouds.online · Case: https://andre-almeida.online/en/portfolio/colecao-margareth
